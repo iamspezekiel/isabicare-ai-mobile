@@ -10,10 +10,11 @@ IsabiCare AI is a native Android application built with **Kotlin** and **Jetpack
 
 | Package | Purpose | Download Link |
 |---|---|---|
-| **Android APK** | Direct installation on Android devices | [Download Latest APK](https://github.com/<your-username>/<your-repo>/releases/latest/download/isabicare-ai.apk) |
-| **Android App Bundle (AAB)** | Google Play Console release & `bundletool` | [Download Latest AAB](https://github.com/<your-username>/<your-repo>/releases/latest/download/isabicare-ai.aab) |
+| **Android APK** | Direct installation on Android devices | [Download Latest APK](https://github.com/iamspezekiel/isabicare-ai-mobile/releases/latest/download/isabicare-ai.apk) |
+| **Android App Bundle (AAB)** | Google Play Console release & `bundletool` | [Download Latest AAB](https://github.com/iamspezekiel/isabicare-ai-mobile/releases/latest/download/isabicare-ai.aab) |
+| **All Releases** | Browse release notes and version history | [View Releases](https://github.com/iamspezekiel/isabicare-ai-mobile/releases) |
 
-> **Note:** Replace `<your-username>/<your-repo>` with your GitHub repository path after publishing `isabicare-ai.apk` and `isabicare-ai.aab` under **GitHub Releases** (local builds are output to `app/build/outputs/apk/debug/app-debug.apk` and `app/build/outputs/bundle/debug/app-debug.aab`).
+> **Release Asset Names:** Upload the built APK and AAB as `isabicare-ai.apk` and `isabicare-ai.aab` in [GitHub Releases](https://github.com/iamspezekiel/isabicare-ai-mobile/releases) (local builds are output to `app/build/outputs/apk/debug/app-debug.apk` and `app/build/outputs/bundle/debug/app-debug.aab`).
 
 ---
 
