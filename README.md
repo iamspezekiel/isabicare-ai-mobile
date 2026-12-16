@@ -167,23 +167,73 @@ Users can disable automatic sleep detection, automatic movement detection, GPS r
 
 ## Building & Testing
 
-### Compile Debug APK
+### Generating APK & AAB Builds
+
+#### Debug APK
 ```bash
 ./gradlew :app:assembleDebug
 ```
+Output: `app/build/outputs/apk/debug/app-debug.apk`
 
-### Run Unit Tests
+#### Debug Android App Bundle (AAB)
+```bash
+./gradlew :app:bundleDebug
+```
+Output: `app/build/outputs/bundle/debug/app-debug.aab`
+
+#### Release APK & AAB (Signed)
+Set your upload keystore environment variables (matching `app/build.gradle.kts` `signingConfigs.release`):
+```bash
+export KEYSTORE_PATH="/path/to/my-upload-key.jks"
+export STORE_PASSWORD="your_store_password"
+export KEY_PASSWORD="your_key_password"
+```
+Then build the signed Release APK and/or AAB:
+```bash
+./gradlew :app:assembleRelease
+./gradlew :app:bundleRelease
+```
+Outputs:
+- Release APK: `app/build/outputs/apk/release/app-release.apk`
+- Release AAB: `app/build/outputs/bundle/release/app-release.aab`
+
+---
+
+## How to Install the App
+
+### Option 1: Install APK Directly on an Android Phone
+1. Download or transfer `app-debug.apk` (or `app-release.apk`) to your Android device.
+2. Open your device's **Files** app and tap the `.apk` file.
+3. If prompted, tap **Settings** and enable **Allow from this source** (*Install unknown apps*).
+4. Tap **Install**, then tap **Open** once installation finishes.
+5. On first launch, sign in with Google and grant **Location**, **Physical Activity**, and **Notification** permissions when prompted for automatic background tracking.
+
+### Option 2: Install APK via USB (ADB)
+1. Enable **Developer Options** and **USB Debugging** on your Android phone and connect it via USB.
+2. Run:
+   ```bash
+   adb install -r app/build/outputs/apk/debug/app-debug.apk
+   ```
+
+### Option 3: Install or Publish an AAB (Android App Bundle)
+Android devices cannot install `.aab` files directly by tapping them—use one of the following methods:
+- **Google Play Console (Recommended for Distribution)**: Upload `app-release.aab` to an internal testing, closed testing, or production track in **Google Play Console**, then install via Google Play.
+- **Local Testing with `bundletool`**:
+  ```bash
+  bundletool build-apks --bundle=app/build/outputs/bundle/debug/app-debug.aab --output=isabicare.apks
+  bundletool install-apks --apks=isabicare.apks
+  ```
+
+---
+
+## Running Tests
+
+### Unit Tests
 ```bash
 ./gradlew :app:testDebugUnitTest --tests "com.example.ExampleUnitTest"
 ```
 
-### Run Firestore Security Rules Tests
+### Firestore Security Rules Tests
 ```bash
 firebase emulators:exec --only firestore "node --test firestore.test.js"
 ```
-
----
-
-## Pushing to GitHub (Google AI Studio)
-
-To push this repository (including this `README.md`) to GitHub from Google AI Studio, open the **GitHub / Export** option in the AI Studio workspace toolbar/settings menu, connect your repository, and commit/push the changes.
