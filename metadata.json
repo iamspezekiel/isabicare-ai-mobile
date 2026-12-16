@@ -1,0 +1,6 @@
+{
+  "name": "IsabiCare AI",
+  "description": "Health, wellness, emergency response, and medical wallet companion app for Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

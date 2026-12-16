@@ -1,0 +1,256 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user health profile, emergency setup, and preferences.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "fullName": { "type": "string", "description": "User full name." },
+        "email": { "type": "string", "description": "User email address." },
+        "phone": { "type": "string", "description": "User phone number." },
+        "dateOfBirth": { "type": "string", "description": "Date of birth string." },
+        "gender": { "type": "string", "description": "Gender selection." },
+        "height": { "type": "string", "description": "User height (e.g. 175 cm)." },
+        "weight": { "type": "string", "description": "User weight (e.g. 70 kg)." },
+        "bloodType": { "type": "string", "description": "Blood group (e.g. O+)." },
+        "genotype": { "type": "string", "description": "Hemoglobin genotype (e.g. AA, AS, SS, AC, SC)." },
+        "organDonor": { "type": "string", "description": "Organ donor preference (Yes, No, Not specified)." },
+        "allergies": { "type": "string", "description": "Known allergies." },
+        "medicalConditions": { "type": "string", "description": "Medical conditions." },
+        "currentMedications": { "type": "string", "description": "Current prescribed or regular medications." },
+        "primaryDoctorContact": { "type": "string", "description": "Primary care doctor name and contact info." },
+        "insuranceProvider": { "type": "string", "description": "Health insurance / HMO provider." },
+        "policyNumber": { "type": "string", "description": "Health insurance policy or member number." },
+        "additionalMedicalNotes": { "type": "string", "description": "Additional emergency medical notes." },
+        "primaryHospitalName": { "type": "string", "description": "Preferred primary hospital name." },
+        "primaryHospitalNumber": { "type": "string", "description": "Primary hospital contact phone number." },
+        "otherMedicalInfo": { "type": "string", "description": "Other medical details such as genotype, implants, or preferences." },
+        "emergencyContactName": { "type": "string", "description": "Primary emergency contact name." },
+        "emergencyContactPhone": { "type": "string", "description": "Primary emergency contact phone." },
+        "emergencyContactRelation": { "type": "string", "description": "Relationship to emergency contact." },
+        "shareLocationInSos": { "type": "boolean", "description": "Whether to include GPS coordinates during SOS." },
+        "subscriptionTier": { "type": "string", "enum": ["free", "plus"], "description": "Active subscription tier." },
+        "biometricUnlockEnabled": { "type": "boolean", "description": "Whether biometric wallet unlock is enabled." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp (FieldValue.serverTimestamp())." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp (FieldValue.serverTimestamp())." }
+      },
+      "required": ["userId", "fullName", "email", "createdAt", "updatedAt"]
+    },
+    "LoginActivity": {
+      "title": "LoginActivity",
+      "description": "Recorded device sign-in session entry for account security review.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the signed-in user." },
+        "deviceName": { "type": "string", "description": "Device manufacturer and model name." },
+        "osVersion": { "type": "string", "description": "Android OS version label." },
+        "appVersion": { "type": "string", "description": "App version string." },
+        "signInMethod": { "type": "string", "description": "Authentication method used (e.g. Google Sign-In)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server sign-in timestamp." }
+      },
+      "required": ["userId", "deviceName", "osVersion", "appVersion", "signInMethod", "createdAt"]
+    },
+    "ActivitySummary": {
+      "title": "ActivitySummary",
+      "description": "Cumulative fitness and sleep activity totals and active session state.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "totalRunningMiles": { "type": "number", "description": "Cumulative running distance in miles." },
+        "totalWalkingMiles": { "type": "number", "description": "Cumulative walking distance in miles." },
+        "totalCyclingMiles": { "type": "number", "description": "Cumulative cycling distance in miles." },
+        "totalSleepMinutes": { "type": "integer", "description": "Cumulative sleep duration in minutes." },
+        "activeType": { "type": "string", "enum": ["NONE", "RUNNING", "WALKING", "CYCLING", "SLEEPING"], "description": "Currently active tracking activity." },
+        "activeStartedAtMs": { "type": "integer", "description": "Epoch millis when current session started." },
+        "activeDistanceMiles": { "type": "number", "description": "Distance accumulated in active session." },
+        "lastSummary": { "type": "string", "description": "Latest AI weekly activity analysis summary." },
+        "lastTip": { "type": "string", "description": "Latest AI actionable health tip." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": ["userId", "totalRunningMiles", "totalWalkingMiles", "totalCyclingMiles", "totalSleepMinutes", "activeType", "createdAt", "updatedAt"]
+    },
+    "DailyActivityLog": {
+      "title": "DailyActivityLog",
+      "description": "Per-day activity metrics keyed by YYYY-MM-DD.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "dateKey": { "type": "string", "description": "ISO date key YYYY-MM-DD." },
+        "runningMiles": { "type": "number", "description": "Miles run on this date." },
+        "walkingMiles": { "type": "number", "description": "Miles walked on this date." },
+        "cyclingMiles": { "type": "number", "description": "Miles cycled on this date." },
+        "sleepMinutes": { "type": "integer", "description": "Minutes slept on this date." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": ["userId", "dateKey", "runningMiles", "walkingMiles", "cyclingMiles", "sleepMinutes", "createdAt", "updatedAt"]
+    },
+    "ActivitySession": {
+      "title": "ActivitySession",
+      "description": "Recorded movement or sleep session supporting unconfirmed automatic background capture, user classification, and optional GPS route geometry.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "activityType": { "type": "string", "enum": ["RUNNING", "WALKING", "CYCLING", "SLEEPING"], "description": "Confirmed or provisional activity classification." },
+        "detectedType": { "type": "string", "enum": ["NONE", "RUNNING", "WALKING", "CYCLING", "SLEEPING"], "description": "Originally auto-detected activity classification." },
+        "confirmationStatus": { "type": "string", "enum": ["CONFIRMED", "UNCONFIRMED", "DISMISSED"], "description": "Review state of the recorded session." },
+        "startedAtMs": { "type": "integer", "description": "Epoch millis when the session began." },
+        "endedAtMs": { "type": "integer", "description": "Epoch millis when the session ended." },
+        "activeDurationSeconds": { "type": "integer", "description": "Active duration in seconds." },
+        "pausedDurationSeconds": { "type": "integer", "description": "Paused duration in seconds." },
+        "distanceMiles": { "type": "number", "description": "Distance covered in miles." },
+        "stepCount": { "type": "integer", "description": "Recorded step count." },
+        "averageSpeedKmh": { "type": "number", "description": "Average speed in km/h." },
+        "autoDetected": { "type": "boolean", "description": "True if captured automatically in the background." },
+        "confidenceScore": { "type": "number", "description": "Detector confidence score in [0.0, 1.0]." },
+        "signalSummary": { "type": "string", "description": "Compact summary of sensor signals that triggered detection." },
+        "routePointsJson": { "type": "string", "description": "Optional serialized route coordinates (omitted or empty when route privacy is enabled)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": [
+        "userId", "activityType", "detectedType", "confirmationStatus",
+        "startedAtMs", "endedAtMs", "activeDurationSeconds", "pausedDurationSeconds",
+        "distanceMiles", "stepCount", "averageSpeedKmh", "autoDetected",
+        "confidenceScore", "createdAt", "updatedAt"
+      ]
+    },
+    "WalletAccount": {
+      "title": "WalletAccount",
+      "description": "User NGN emergency medical wallet and linked Solana wallet metadata.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "ngnBalanceKobo": { "type": "integer", "description": "Current NGN balance in kobo." },
+        "totalInKobo": { "type": "integer", "description": "Cumulative money in (kobo)." },
+        "totalOutKobo": { "type": "integer", "description": "Cumulative money out (kobo)." },
+        "pinConfigured": { "type": "boolean", "description": "Whether 4-digit wallet PIN is configured." },
+        "pinHash": { "type": "string", "description": "Salted SHA-256 hash of 4-digit wallet PIN." },
+        "virtualAccountBank": { "type": "string", "description": "Monnify virtual account bank name." },
+        "virtualAccountNumber": { "type": "string", "description": "Dedicated 10-digit virtual account number." },
+        "virtualAccountName": { "type": "string", "description": "Virtual account holder name." },
+        "handle": { "type": "string", "description": "User @handle for P2P transfers." },
+        "solanaAddress": { "type": "string", "description": "Linked Solana public address." },
+        "solBalance": { "type": "number", "description": "SOL balance." },
+        "usdcBalance": { "type": "number", "description": "USDC balance on Solana." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": ["userId", "ngnBalanceKobo", "totalInKobo", "totalOutKobo", "pinConfigured", "createdAt", "updatedAt"]
+    },
+    "WalletTransaction": {
+      "title": "WalletTransaction",
+      "description": "Immutable NGN or Crypto wallet transaction ledger entry.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "txType": { "type": "string", "enum": ["deposit", "withdraw", "transfer_out", "transfer_in", "crypto_send", "crypto_receive"], "description": "Transaction category." },
+        "currency": { "type": "string", "enum": ["NGN", "SOL", "USDC"], "description": "Transaction currency." },
+        "amountMinor": { "type": "integer", "description": "Amount in minor units (kobo for NGN, lamports/micro-units)." },
+        "displayAmount": { "type": "number", "description": "Human-readable decimal amount." },
+        "description": { "type": "string", "description": "Transaction summary." },
+        "counterparty": { "type": "string", "description": "Bank account, @handle, or wallet address." },
+        "reference": { "type": "string", "description": "Unique transaction reference." },
+        "status": { "type": "string", "enum": ["completed", "pending", "refunded"], "description": "Transaction status." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": ["userId", "txType", "currency", "amountMinor", "displayAmount", "description", "reference", "status", "createdAt", "updatedAt"]
+    },
+    "FacilitySubmission": {
+      "title": "FacilitySubmission",
+      "description": "User-submitted healthcare facility directory suggestion.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the submitter." },
+        "name": { "type": "string", "description": "Facility name." },
+        "address": { "type": "string", "description": "Full street address." },
+        "facilityType": { "type": "string", "description": "Facility category." },
+        "services": { "type": "string", "description": "Comma-separated services." },
+        "phone": { "type": "string", "description": "Optional phone number." },
+        "openingHours": { "type": "string", "description": "Opening hours." },
+        "submitterName": { "type": "string", "description": "Name of person submitting." },
+        "submitterEmail": { "type": "string", "description": "Email of person submitting." },
+        "status": { "type": "string", "enum": ["pending", "approved"], "description": "Moderation status." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": ["userId", "name", "address", "facilityType", "services", "openingHours", "submitterName", "submitterEmail", "status", "createdAt", "updatedAt"]
+    },
+    "WalletHandle": {
+      "title": "WalletHandle",
+      "description": "Exact-lookup P2P handle/email-hash directory entry mapping to a wallet owner UID.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the wallet owner." },
+        "handle": { "type": "string", "description": "Normalized @handle for display." },
+        "displayName": { "type": "string", "description": "Public display name for transfer confirmation." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": ["userId", "handle", "displayName", "createdAt", "updatedAt"]
+    },
+    "P2pTransfer": {
+      "title": "P2pTransfer",
+      "description": "Peer-to-peer NGN transfer record created by sender and claimed atomically by recipient.",
+      "type": "object",
+      "properties": {
+        "senderUid": { "type": "string", "description": "Firebase Auth UID of the sender." },
+        "recipientUid": { "type": "string", "description": "Firebase Auth UID of the recipient." },
+        "senderHandle": { "type": "string", "description": "Sender @handle or display label." },
+        "recipientHandle": { "type": "string", "description": "Recipient @handle or display label." },
+        "amountKobo": { "type": "integer", "description": "Transfer amount in kobo." },
+        "note": { "type": "string", "description": "Optional transfer note." },
+        "reference": { "type": "string", "description": "Unique P2P transfer reference." },
+        "status": { "type": "string", "enum": ["pending", "claimed", "cancelled"], "description": "Claim lifecycle status." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server creation timestamp." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server update timestamp." }
+      },
+      "required": ["senderUid", "recipientUid", "senderHandle", "recipientHandle", "amountKobo", "reference", "status", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user health profile, emergency setup, and preferences."
+    },
+    "/users/{userId}/login_activity/{activityId}": {
+      "schema": { "$ref": "#/entities/LoginActivity" },
+      "description": "Private chronological sign-in activity log for the user."
+    },
+    "/activities/{userId}": {
+      "schema": { "$ref": "#/entities/ActivitySummary" },
+      "description": "User activity tracking summary and active session."
+    },
+    "/activities/{userId}/daily/{dateKey}": {
+      "schema": { "$ref": "#/entities/DailyActivityLog" },
+      "description": "Rolling daily activity metrics per user."
+    },
+    "/activities/{userId}/sessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/ActivitySession" },
+      "description": "Recorded movement and sleep sessions including unconfirmed automatic captures and optional GPS routes."
+    },
+    "/wallets/{userId}": {
+      "schema": { "$ref": "#/entities/WalletAccount" },
+      "description": "User emergency wallet balances and account details."
+    },
+    "/wallet_transactions/{txId}": {
+      "schema": { "$ref": "#/entities/WalletTransaction" },
+      "description": "Owner-scoped wallet transaction ledger."
+    },
+    "/facility_submissions/{submissionId}": {
+      "schema": { "$ref": "#/entities/FacilitySubmission" },
+      "description": "User-submitted healthcare facilities for directory review."
+    },
+    "/wallet_handles/{handleKey}": {
+      "schema": { "$ref": "#/entities/WalletHandle" },
+      "description": "Exact-key P2P handle/email lookup directory."
+    },
+    "/p2p_transfers/{transferId}": {
+      "schema": { "$ref": "#/entities/P2pTransfer" },
+      "description": "Claimable peer-to-peer NGN transfers between IsabiCare users."
+    }
+  }
+}

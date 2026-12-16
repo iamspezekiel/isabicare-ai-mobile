@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "ak-1",
+    "name": "University of Uyo Teaching Hospital",
+    "type": "Hospital",
+    "address": "Abak Road, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.029,
+    "longitude": 7.907,
+    "phone": "08029990001",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Maternity",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-2",
+    "name": "Ibom Specialist Hospital",
+    "type": "Specialist Center",
+    "address": "Ikot Ekpene Road, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.044,
+    "longitude": 7.925,
+    "phone": "08029990002",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Cardiology",
+      "Nephrology",
+      "Surgery",
+      "Advanced Diagnostics"
+    ]
+  },
+  {
+    "id": "ak_premier_clinic",
+    "name": "Premier Medical Clinic Ewet",
+    "type": "Clinic",
+    "address": "24 Ewet Housing Estate, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.0258,
+    "longitude": 7.9344,
+    "phone": "+2348027788990",
+    "openingHours": "Mon-Sun 8:00 AM - 10:00 PM",
+    "services": [
+      "Primary Care",
+      "Maternity Checkups",
+      "Pediatrics",
+      "Urgent Care"
+    ]
+  },
+  {
+    "id": "ak_shelter_pharmacy",
+    "name": "Shelter Afrique Care Pharmacy",
+    "type": "Pharmacy",
+    "address": "15 Oron Road, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.0332,
+    "longitude": 7.9412,
+    "phone": "+2348061122334",
+    "openingHours": "Mon-Sun 8:00 AM - 9:30 PM",
+    "services": [
+      "Prescriptions",
+      "Chronic Care Refills",
+      "BP & Sugar Screening"
+    ]
+  },
+  {
+    "id": "ak_life_diag",
+    "name": "Lifeline Diagnostics Uyo",
+    "type": "Diagnostic Center",
+    "address": "56 Ikot Ekpene Road, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.0419,
+    "longitude": 7.9182,
+    "phone": "+2348036677889",
+    "openingHours": "Mon-Sat 7:30 AM - 6:00 PM",
+    "services": [
+      "4D Ultrasound",
+      "ECG",
+      "Blood Chemistry",
+      "Microbiology"
+    ]
+  },
+  {
+    "id": "ak_pearl_dental",
+    "name": "Ibom Pearl Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "9 Udoudoma Avenue, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.0214,
+    "longitude": 7.9296,
+    "phone": "+2348123344556",
+    "openingHours": "Mon-Sat 9:00 AM - 5:30 PM",
+    "services": [
+      "Dental Checkup",
+      "Fillings",
+      "Root Canal",
+      "Pediatric Dentistry"
+    ]
+  },
+  {
+    "id": "ak_serene_spa",
+    "name": "Tropicana Wellness & Spa",
+    "type": "Spa",
+    "address": "31 Nsikak Eduok Avenue, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.0289,
+    "longitude": 7.9455,
+    "phone": "+2348094455661",
+    "openingHours": "Tue-Sun 9:00 AM - 8:00 PM",
+    "services": [
+      "Swedish Massage",
+      "Sauna",
+      "Facial Therapy",
+      "Body Scrub"
+    ]
+  },
+  {
+    "id": "ak_active_gym",
+    "name": "Uyo Pulse Fitness Club",
+    "type": "Gym",
+    "address": "18 Osongama Estate, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.0185,
+    "longitude": 7.9498,
+    "phone": "+2348169988770",
+    "openingHours": "Mon-Sat 6:00 AM - 9:00 PM",
+    "services": [
+      "Cardio",
+      "CrossFit",
+      "Spinning",
+      "Body Composition"
+    ]
+  },
+  {
+    "id": "ak-3",
+    "name": "St. Luke's Hospital, Anua",
+    "type": "Hospital",
+    "address": "Nwaniba Road, Anua, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.032,
+    "longitude": 7.949,
+    "phone": "08029990003",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Maternity",
+      "Pediatrics",
+      "Emergency Care",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-4",
+    "name": "Mercy Hospital, Abak",
+    "type": "Hospital",
+    "address": "Mercy Hospital Road, Abak, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 4.978,
+    "longitude": 7.788,
+    "phone": "08029990004",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Maternity",
+      "Emergency Care",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "ak-5",
+    "name": "General Hospital, Ikot Ekpene",
+    "type": "Hospital",
+    "address": "Uyo Road, Ikot Ekpene, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.183,
+    "longitude": 7.712,
+    "phone": "08029990005",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Surgery",
+      "Maternity",
+      "Pediatrics"
+    ]
+  },
+  {
+    "id": "ak-6",
+    "name": "Life Care Hospital",
+    "type": "Clinic",
+    "address": "23, Udo Udoma Avenue, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.024,
+    "longitude": 7.923,
+    "phone": "08029990006",
+    "openingHours": "Mon-Sat 8am-9pm",
+    "services": [
+      "General Consultation",
+      "Health Checkups",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-7",
+    "name": "San Dominique Hospital",
+    "type": "Hospital",
+    "address": "Uqua Road, Eket, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 4.645,
+    "longitude": 7.928,
+    "phone": "08029990007",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "ak-8",
+    "name": "Anie Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "183 Ikot Ekpene Rd, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.041,
+    "longitude": 7.922,
+    "phone": "08029990008",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Whitening",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "ak-9",
+    "name": "Goodnews Fitness Gym",
+    "type": "Gym",
+    "address": "29, Ikot Ekpene Road, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.042,
+    "longitude": 7.923,
+    "phone": "08029990009",
+    "openingHours": "Mon-Sat 6am-9pm",
+    "services": [
+      "Weight Training",
+      "Cardio Equipment",
+      "Personal Training",
+      "Aerobics"
+    ]
+  },
+  {
+    "id": "ak-10",
+    "name": "Family Life Medical Centre",
+    "type": "Clinic",
+    "address": "203 Nwaniba road, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.031,
+    "longitude": 7.945,
+    "phone": "08029990010",
+    "openingHours": "24/7",
+    "services": [
+      "Family Medicine",
+      "Health Checkups",
+      "Vaccinations",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-11",
+    "name": "Samaritan Clinic/ Hospital",
+    "type": "Hospital",
+    "address": "7 EKONG UKO STREET, EKET",
+    "state": "Akwa Ibom",
+    "latitude": 4.643,
+    "longitude": 7.927,
+    "phone": "08064752204",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-12",
+    "name": "Cozar Specialist Hospital",
+    "type": "Hospital",
+    "address": "No. 6 Main School Road, Off Hospital Road, Eket",
+    "state": "Akwa Ibom",
+    "latitude": 4.646,
+    "longitude": 7.929,
+    "phone": "08036501818",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "ak-13",
+    "name": "Domingo Specialist Hospital",
+    "type": "Hospital",
+    "address": "PLOT 9, UNIT E, BEN UDOH STR, EWET HOUSING ESTATE",
+    "state": "Akwa Ibom",
+    "latitude": 5.015,
+    "longitude": 7.935,
+    "phone": "08034057550",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-14",
+    "name": "Jeconiah Specialist Hospital",
+    "type": "Hospital",
+    "address": "BANKING LAYOUT OFF UDO UDOMA, OPP AKWA IBOM SATE HOUSE OF ASSEMBLY, UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.025,
+    "longitude": 7.924,
+    "phone": "08035784531",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "ak-15",
+    "name": "Unwanna Family Hospital",
+    "type": "Hospital",
+    "address": "16 NKEMBA STREET , UYO,",
+    "state": "Akwa Ibom",
+    "latitude": 5.035,
+    "longitude": 7.938,
+    "phone": "08028102307",
+    "openingHours": "24/7",
+    "services": [
+      "Family Medicine",
+      "Maternity",
+      "Pediatrics",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "ak-16",
+    "name": "SAN DOMINIQUE HOSPITAL",
+    "type": "Hospital",
+    "address": "PLOT 3, UNIT G,EWET HOUSING ESTATE, UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.016,
+    "longitude": 7.936,
+    "phone": "08033510775",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "ak-17",
+    "name": "NEDEKE CHILDRENS HOSPITAL",
+    "type": "Hospital",
+    "address": "34 UDO EKPO MKPO STREET OFF NWANIBA ROAD, UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.033,
+    "longitude": 7.951,
+    "phone": "08023244902",
+    "openingHours": "24/7",
+    "services": [
+      "Pediatrics",
+      "Emergency Care",
+      "Neonatal Care",
+      "Vaccinations"
+    ]
+  },
+  {
+    "id": "ak-18",
+    "name": "MFON ABASI MEDICAL CENTER",
+    "type": "Hospital",
+    "address": "10, GIBBS STREET, UYO, AKWA IBOM STATE",
+    "state": "Akwa Ibom",
+    "latitude": 5.038,
+    "longitude": 7.931,
+    "phone": "08023160661",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-19",
+    "name": "Smile Well Dental Clinic Limited",
+    "type": "Dental Clinic",
+    "address": "NO 405 ORON ROAD, BY DAN BASSEY STREET MBIABONG UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.001,
+    "longitude": 7.945,
+    "phone": "08065336028",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Whitening"
+    ]
+  },
+  {
+    "id": "ak-20",
+    "name": "Cee Jay Vision Centre",
+    "type": "Optical Center",
+    "address": "7 EKPO OBOT STREET, UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.037,
+    "longitude": 7.933,
+    "phone": "08027264697",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-21",
+    "name": "Majesty Hospital",
+    "type": "Hospital",
+    "address": "60, Wellington Bassey Way Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.045,
+    "longitude": 7.935,
+    "phone": "09058940338",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-22",
+    "name": "Mount Olive Clinic and Maternity",
+    "type": "Clinic",
+    "address": "8, Ebong Essien Street, Off Ikot - Ekpene Road, Uyo,",
+    "state": "Akwa Ibom",
+    "latitude": 5.043,
+    "longitude": 7.924,
+    "phone": "08022232072",
+    "openingHours": "24/7",
+    "services": [
+      "Maternity",
+      "General Consultation",
+      "Pediatrics"
+    ]
+  },
+  {
+    "id": "ak-23",
+    "name": "Majesty Hospital and Eye Centre",
+    "type": "Optical Center",
+    "address": "60, Wellington Bassey Way Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.045,
+    "longitude": 7.935,
+    "phone": "09058940338",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Eye Surgery"
+    ]
+  },
+  {
+    "id": "ak-24",
+    "name": "Peace Medical Centre( UYO)",
+    "type": "Hospital",
+    "address": "Plot 68, Green Spring estate shelter Afrique Housing Estate, Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.012,
+    "longitude": 7.942,
+    "phone": "08036669406",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-25",
+    "name": "premier medical services",
+    "type": "Hospital",
+    "address": "3 HIGH TENSION LANE, UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.039,
+    "longitude": 7.939,
+    "phone": "07064879822",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "ak-26",
+    "name": "ST. ATHANASIUS HOSPITAL LIMITED",
+    "type": "Hospital",
+    "address": "1, UFEH STREET, FEDERAL HOUSING ESTATE, ABAK ROAD",
+    "state": "Akwa Ibom",
+    "latitude": 5.028,
+    "longitude": 7.908,
+    "phone": "08039235370",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-27",
+    "name": "Niger Optical- Uyo",
+    "type": "Optical Center",
+    "address": "35 Ekpanya Street, Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.036,
+    "longitude": 7.937,
+    "phone": "08118919452",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-28",
+    "name": "Niger Optical- Eket",
+    "type": "Optical Center",
+    "address": "20A Eket/ Oron Road, Eket",
+    "state": "Akwa Ibom",
+    "latitude": 4.641,
+    "longitude": 7.932,
+    "phone": "08161536294",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-29",
+    "name": "St athanasius Dental",
+    "type": "Dental Clinic",
+    "address": "1, UFEH STREET, FEDERAL HOSUSING ESTATE, ABAK ROAD",
+    "state": "Akwa Ibom",
+    "latitude": 5.028,
+    "longitude": 7.908,
+    "phone": "08039235370",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "ak-30",
+    "name": "St Athanasius Optical",
+    "type": "Optical Center",
+    "address": "1, UFEH STREET, FEDERAL HOSUSING ESTATE, ABAK ROAD",
+    "state": "Akwa Ibom",
+    "latitude": 5.028,
+    "longitude": 7.908,
+    "phone": "07081896107",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-31",
+    "name": "ZITADEL EYE CLINIC (UYO)",
+    "type": "Optical Center",
+    "address": "60 OSONGAMA ROAD UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.019,
+    "longitude": 7.941,
+    "phone": "07032083265",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-32",
+    "name": "EVERGREEN MEDICAL CENTRE",
+    "type": "Hospital",
+    "address": "4 Otong Road, off Market Road, Ikot Ekpene, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.184,
+    "longitude": 7.713,
+    "phone": "08068506918",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-33",
+    "name": "ALPHA VISION EYE CENTER",
+    "type": "Optical Center",
+    "address": "2 Udosen Uko street off Nwaniba road Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.034,
+    "longitude": 7.953,
+    "phone": "08030810366",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Vision Therapy"
+    ]
+  },
+  {
+    "id": "ak-34",
+    "name": "NET CARE PHYSIOTHERAPY",
+    "type": "Physiotherapy Clinic",
+    "address": "20 IBB AVENUE UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.03,
+    "longitude": 7.92,
+    "phone": "08033839314",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Physical Therapy",
+      "Rehabilitation",
+      "Sports Injury",
+      "Post-operative care"
+    ]
+  },
+  {
+    "id": "ak-35",
+    "name": "ROMIVIC SPECIALIST CLINIC",
+    "type": "Clinic",
+    "address": "18 ISONG UDO ITO STREET OFF UQUA ROAD EKET",
+    "state": "Akwa Ibom",
+    "latitude": 4.647,
+    "longitude": 7.93,
+    "phone": "08036695707",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Consultation",
+      "General Medicine",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "ak-36",
+    "name": "ANUZI EYE CLINIC (UYO)",
+    "type": "Optical Center",
+    "address": "SUITE 5 INSWAD PLAZA OPPOSITE LUCKY FILLING STTION IDORO ROAD UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.05,
+    "longitude": 7.91,
+    "phone": "08034215669",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-37",
+    "name": "Hephzibah Eyecare- UYO",
+    "type": "Optical Center",
+    "address": "287, Oron Road, Itiam Bus Stop (Beside Forte Oil), Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.01,
+    "longitude": 7.94,
+    "phone": "08134264018",
+    "openingHours": "Mon-Sat 8:30am-5:30pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "ak-38",
+    "name": "UWAKMFON CLINICS AND HOSPITAL",
+    "type": "Hospital",
+    "address": "55 IDIONGNKA STREET UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.04,
+    "longitude": 7.93,
+    "phone": "08023082382",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "ak-39",
+    "name": "Zerah International Eye Hospital",
+    "type": "Optical Center",
+    "address": "14 Obong street, off IBB way, Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.031,
+    "longitude": 7.922,
+    "phone": "8063667988",
+    "openingHours": "24/7",
+    "services": [
+      "Eye Surgery",
+      "Specialist Eye Care",
+      "Eye Examination"
+    ]
+  },
+  {
+    "id": "ak-40",
+    "name": "Neon Health Services Limited",
+    "type": "Hospital",
+    "address": "Plot 132 unit A G line Ewet housing estate , Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.017,
+    "longitude": 7.937,
+    "phone": "9150617554",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "ak-41",
+    "name": "Monty Suites Gym",
+    "type": "Gym",
+    "address": "37 General Edet Akpan Avenue, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.02,
+    "longitude": 7.92,
+    "phone": "07038091700",
+    "openingHours": "Mon-Sun 6am-10pm",
+    "services": [
+      "Weight Training",
+      "Cardio Equipment",
+      "Swimming Pool",
+      "Personal Training"
+    ]
+  },
+  {
+    "id": "ak-42",
+    "name": "Monty Suites Spa",
+    "type": "Spa",
+    "address": "37 General Edet Akpan Avenue, Uyo, Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.02,
+    "longitude": 7.92,
+    "phone": "07038091700",
+    "openingHours": "Mon-Sun 10am-9pm",
+    "services": [
+      "Massage",
+      "Sauna",
+      "Steam Room",
+      "Beauty Treatments"
+    ]
+  },
+  {
+    "id": "ak-43",
+    "name": "MENDITH DENTAL SURGERY",
+    "type": "Dental Clinic",
+    "address": "29b Afaha-Eket road Eket",
+    "state": "Akwa Ibom",
+    "latitude": 4.65,
+    "longitude": 7.93,
+    "phone": "08032156272",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Surgery",
+      "Dental Checkup",
+      "Fillings",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "ak-44",
+    "name": "Divine Love Hospital",
+    "type": "Hospital",
+    "address": "Divine Love Hospital, Utu Ikot Imonte, Etim Ekpo LGA, Akwa Ibom State, Nigeria.",
+    "state": "Akwa Ibom",
+    "latitude": 4.88,
+    "longitude": 7.66,
+    "phone": "08064684046",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "ak-45",
+    "name": "Crisp Vision Eye Clinic",
+    "type": "Optical Center",
+    "address": "23b Uqua Road Eket, Akwa Ibom State",
+    "state": "Akwa Ibom",
+    "latitude": 4.648,
+    "longitude": 7.929,
+    "phone": "08080112443",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-46",
+    "name": "CEDAR AND OLIVE CLINIC",
+    "type": "Clinic",
+    "address": "62 Port Harcourt street, Abak",
+    "state": "Akwa Ibom",
+    "latitude": 4.98,
+    "longitude": 7.79,
+    "phone": "08121976988",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Minor Procedures",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "ak-47",
+    "name": "Blue Gloves hospital",
+    "type": "Hospital",
+    "address": "No. 2 Sylvanus Okon Street, Off Edet Akpan Avenue, Uyo, Akwa Ibom State",
+    "state": "Akwa Ibom",
+    "latitude": 5.021,
+    "longitude": 7.921,
+    "phone": "08109721819",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "ak-48",
+    "name": "Mediques Plus Hospital",
+    "type": "Hospital",
+    "address": "H22 Ewet Housing Estate, Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.018,
+    "longitude": 7.938,
+    "phone": "08133756264",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-49",
+    "name": "Pinnacle Hospital",
+    "type": "Hospital",
+    "address": "10 Quality Ceramics road, Afaha Obong Itam, Itam Police station",
+    "state": "Akwa Ibom",
+    "latitude": 5.1,
+    "longitude": 7.9,
+    "phone": "08060449215",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "ak-50",
+    "name": "La Reine Spa",
+    "type": "Spa",
+    "address": "2 Apostolic road, Osongama Estate, Uyo Akwa Ibom state",
+    "state": "Akwa Ibom",
+    "latitude": 5.022,
+    "longitude": 7.942,
+    "phone": "08056180350",
+    "openingHours": "Tue-Sun 10am-7pm",
+    "services": [
+      "Massage",
+      "Facials",
+      "Body Treatments",
+      "Wellness"
+    ]
+  },
+  {
+    "id": "ak-51",
+    "name": "Nathel Eye Clinic",
+    "type": "Optical Center",
+    "address": "No 65 Iboko street, Uyo, Akwa-Ibom State",
+    "state": "Akwa Ibom",
+    "latitude": 5.039,
+    "longitude": 7.932,
+    "phone": "07084151360",
+    "openingHours": "Mon-Fri 8am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "ak-52",
+    "name": "Fulcare Medical Consultancy",
+    "type": "Clinic",
+    "address": "15bEkpanya street Uyo Akwa Ibom",
+    "state": "Akwa Ibom",
+    "latitude": 5.036,
+    "longitude": 7.937,
+    "phone": "08063370718",
+    "openingHours": "By Appointment",
+    "services": [
+      "Specialist Consultation",
+      "General Medicine",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "ak-53",
+    "name": "City Clinic and infirmary",
+    "type": "Clinic",
+    "address": "30d, Godwin Abbe Avenue, Ewet housing Estate, Uyo, Akwa Ibom state.",
+    "state": "Akwa Ibom",
+    "latitude": 5.019,
+    "longitude": 7.939,
+    "phone": "08066111110",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "First Aid",
+      "Minor Procedures"
+    ]
+  },
+  {
+    "id": "ak-54",
+    "name": "Omega Fortune Clinic",
+    "type": "Clinic",
+    "address": "NO. 2 UDOSEN UKO STREET OFF NWANIBA ROAD UYO, AKWA IBOM STATE",
+    "state": "Akwa Ibom",
+    "latitude": 5.034,
+    "longitude": 7.953,
+    "phone": "07011545075",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Health Checkups",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "ak-55",
+    "name": "Saglophil Specialist Hospital",
+    "type": "Hospital",
+    "address": "C-10 EWET HOUSING EXTENSION, UYO",
+    "state": "Akwa Ibom",
+    "latitude": 5.014,
+    "longitude": 7.94,
+    "phone": "08023253923",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "ak-56",
+    "name": "Pinnacle Medical Center Eket",
+    "type": "Hospital",
+    "address": "20 Ekpene Ukpa Avenue, opposite ministry of works, Eket.",
+    "state": "Akwa Ibom",
+    "latitude": 4.649,
+    "longitude": 7.931,
+    "phone": "08060449215",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "ak-57",
+    "name": "Ibom Multi-Specialty Hospital",
+    "type": "Specialist Center",
+    "address": "Ekit Itam 11, Uyo-Ikot Ekpene road, Uyo",
+    "state": "Akwa Ibom",
+    "latitude": 5.08,
+    "longitude": 7.9,
+    "phone": "08032746974",
+    "openingHours": "24/7",
+    "services": [
+      "Cardiology",
+      "Nephrology",
+      "Oncology",
+      "Advanced Surgery",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "ak-58",
+    "name": "Abasinnyin-Ekeme Medical Centre",
+    "type": "Hospital",
+    "address": "Ikot Idaha, Ibiono Ibom, Akwa Ibom State.",
+    "state": "Akwa Ibom",
+    "latitude": 5.25,
+    "longitude": 7.85,
+    "phone": "08023462874",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Community Health"
+    ]
+  }
+]

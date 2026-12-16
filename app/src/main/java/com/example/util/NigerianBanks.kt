@@ -1,0 +1,51 @@
+package com.example.util
+
+import com.example.domain.model.BankInfo
+
+object NigerianBanks {
+    val all: List<BankInfo> = listOf(
+        BankInfo("044", "Access Bank"),
+        BankInfo("063", "Access Bank (Diamond)"),
+        BankInfo("035A", "ALAT by WEMA"),
+        BankInfo("401", "ASO Savings and Loans"),
+        BankInfo("50931", "Bowen Microfinance Bank"),
+        BankInfo("50823", "CEMCS Microfinance Bank"),
+        BankInfo("023", "Citibank Nigeria"),
+        BankInfo("559", "Coronation Merchant Bank"),
+        BankInfo("050", "Ecobank Nigeria"),
+        BankInfo("562", "Ekondo Microfinance Bank"),
+        BankInfo("070", "Fidelity Bank"),
+        BankInfo("011", "First Bank of Nigeria"),
+        BankInfo("214", "First City Monument Bank (FCMB)"),
+        BankInfo("501", "FSDH Merchant Bank"),
+        BankInfo("00103", "Globus Bank"),
+        BankInfo("058", "Guaranty Trust Bank (GTBank)"),
+        BankInfo("50383", "Hasal Microfinance Bank"),
+        BankInfo("030", "Heritage Bank"),
+        BankInfo("301", "Jaiz Bank"),
+        BankInfo("082", "Keystone Bank"),
+        BankInfo("50211", "Kuda Bank"),
+        BankInfo("90052", "Lagos Building Investment Company"),
+        BankInfo("999992", "Opay Digital Services (OPay)"),
+        BankInfo("999991", "PalmPay"),
+        BankInfo("50515", "Moniepoint Microfinance Bank"),
+        BankInfo("526", "Parallex Bank"),
+        BankInfo("076", "Polaris Bank"),
+        BankInfo("101", "Providus Bank"),
+        BankInfo("502", "Rand Merchant Bank"),
+        BankInfo("125", "Rubies Microfinance Bank"),
+        BankInfo("51310", "Sparkle Microfinance Bank"),
+        BankInfo("221", "Stanbic IBTC Bank"),
+        BankInfo("068", "Standard Chartered Bank"),
+        BankInfo("232", "Sterling Bank"),
+        BankInfo("100", "Suntrust Bank"),
+        BankInfo("302", "TAJ Bank"),
+        BankInfo("102", "Titan Trust Bank"),
+        BankInfo("032", "Union Bank of Nigeria"),
+        BankInfo("033", "United Bank for Africa (UBA)"),
+        BankInfo("215", "Unity Bank"),
+        BankInfo("566", "VFD Microfinance Bank"),
+        BankInfo("035", "Wema Bank"),
+        BankInfo("057", "Zenith Bank")
+    )
+}

@@ -1,0 +1,519 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isOptionalString(data, key, maxLen) {
+      return !(key in data) || (data[key] is string && data[key].size() <= maxLen);
+    }
+
+    function isOptionalBool(data, key) {
+      return !(key in data) || data[key] is bool;
+    }
+
+    function isValidUserProfile(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 120 &&
+             data.email is string && data.email.size() >= 3 && data.email.size() <= 200 &&
+             isOptionalString(data, 'phone', 40) &&
+             isOptionalString(data, 'dateOfBirth', 32) &&
+             isOptionalString(data, 'gender', 40) &&
+             isOptionalString(data, 'height', 32) &&
+             isOptionalString(data, 'weight', 32) &&
+             isOptionalString(data, 'bloodType', 16) &&
+             isOptionalString(data, 'genotype', 16) &&
+             isOptionalString(data, 'organDonor', 32) &&
+             isOptionalString(data, 'allergies', 500) &&
+             isOptionalString(data, 'medicalConditions', 500) &&
+             isOptionalString(data, 'currentMedications', 500) &&
+             isOptionalString(data, 'primaryDoctorContact', 160) &&
+             isOptionalString(data, 'insuranceProvider', 160) &&
+             isOptionalString(data, 'policyNumber', 80) &&
+             isOptionalString(data, 'additionalMedicalNotes', 1000) &&
+             isOptionalString(data, 'primaryHospitalName', 160) &&
+             isOptionalString(data, 'primaryHospitalNumber', 40) &&
+             isOptionalString(data, 'otherMedicalInfo', 500) &&
+             isOptionalString(data, 'emergencyContactName', 120) &&
+             isOptionalString(data, 'emergencyContactPhone', 40) &&
+             isOptionalString(data, 'emergencyContactRelation', 60) &&
+             isOptionalBool(data, 'shareLocationInSos') &&
+             (!('subscriptionTier' in data) || data.subscriptionTier in ['free', 'plus']) &&
+             isOptionalBool(data, 'biometricUnlockEnabled') &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidActivitySummary(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.totalRunningMiles is number && data.totalRunningMiles >= 0 && data.totalRunningMiles <= 1000000 &&
+             data.totalWalkingMiles is number && data.totalWalkingMiles >= 0 && data.totalWalkingMiles <= 1000000 &&
+             data.totalCyclingMiles is number && data.totalCyclingMiles >= 0 && data.totalCyclingMiles <= 1000000 &&
+             data.totalSleepMinutes is int && data.totalSleepMinutes >= 0 && data.totalSleepMinutes <= 10000000 &&
+             data.activeType in ['NONE', 'RUNNING', 'WALKING', 'CYCLING', 'SLEEPING'] &&
+             (!('activeStartedAtMs' in data) || (data.activeStartedAtMs is int && data.activeStartedAtMs >= 0)) &&
+             (!('activeDistanceMiles' in data) || (data.activeDistanceMiles is number && data.activeDistanceMiles >= 0 && data.activeDistanceMiles <= 10000)) &&
+             isOptionalString(data, 'lastSummary', 2000) &&
+             isOptionalString(data, 'lastTip', 1000) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidDailyActivityLog(data, dateKey) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.dateKey is string && data.dateKey == dateKey && dateKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') &&
+             data.runningMiles is number && data.runningMiles >= 0 && data.runningMiles <= 10000 &&
+             data.walkingMiles is number && data.walkingMiles >= 0 && data.walkingMiles <= 10000 &&
+             data.cyclingMiles is number && data.cyclingMiles >= 0 && data.cyclingMiles <= 10000 &&
+             data.sleepMinutes is int && data.sleepMinutes >= 0 && data.sleepMinutes <= 1440 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidActivitySession(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.activityType in ['RUNNING', 'WALKING', 'CYCLING', 'SLEEPING'] &&
+             data.detectedType in ['NONE', 'RUNNING', 'WALKING', 'CYCLING', 'SLEEPING'] &&
+             data.confirmationStatus in ['CONFIRMED', 'UNCONFIRMED', 'DISMISSED'] &&
+             data.startedAtMs is int && data.startedAtMs >= 0 &&
+             data.endedAtMs is int && data.endedAtMs >= data.startedAtMs &&
+             data.activeDurationSeconds is int && data.activeDurationSeconds >= 0 && data.activeDurationSeconds <= 604800 &&
+             data.pausedDurationSeconds is int && data.pausedDurationSeconds >= 0 && data.pausedDurationSeconds <= 604800 &&
+             data.distanceMiles is number && data.distanceMiles >= 0 && data.distanceMiles <= 10000 &&
+             data.stepCount is int && data.stepCount >= 0 && data.stepCount <= 500000 &&
+             data.averageSpeedKmh is number && data.averageSpeedKmh >= 0 && data.averageSpeedKmh <= 300 &&
+             data.autoDetected is bool &&
+             data.confidenceScore is number && data.confidenceScore >= 0 && data.confidenceScore <= 1 &&
+             isOptionalString(data, 'signalSummary', 300) &&
+             isOptionalString(data, 'routePointsJson', 24000) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidWalletAccount(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.ngnBalanceKobo is int && data.ngnBalanceKobo >= 0 && data.ngnBalanceKobo <= 100000000000 &&
+             data.totalInKobo is int && data.totalInKobo >= 0 && data.totalInKobo <= 100000000000 &&
+             data.totalOutKobo is int && data.totalOutKobo >= 0 && data.totalOutKobo <= 100000000000 &&
+             data.pinConfigured is bool &&
+             isOptionalString(data, 'pinHash', 128) &&
+             isOptionalString(data, 'virtualAccountBank', 80) &&
+             isOptionalString(data, 'virtualAccountNumber', 20) &&
+             isOptionalString(data, 'virtualAccountName', 120) &&
+             isOptionalString(data, 'handle', 40) &&
+             isOptionalString(data, 'solanaAddress', 64) &&
+             (!('solBalance' in data) || (data.solBalance is number && data.solBalance >= 0 && data.solBalance <= 10000000)) &&
+             (!('usdcBalance' in data) || (data.usdcBalance is number && data.usdcBalance >= 0 && data.usdcBalance <= 1000000000)) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidWalletTransaction(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.txType in ['deposit', 'withdraw', 'transfer_out', 'transfer_in', 'crypto_send', 'crypto_receive'] &&
+             data.currency in ['NGN', 'SOL', 'USDC'] &&
+             data.amountMinor is int && data.amountMinor >= 0 && data.amountMinor <= 100000000000 &&
+             data.displayAmount is number && data.displayAmount >= 0 && data.displayAmount <= 1000000000 &&
+             data.description is string && data.description.size() >= 1 && data.description.size() <= 240 &&
+             isOptionalString(data, 'counterparty', 160) &&
+             data.reference is string && data.reference.size() >= 3 && data.reference.size() <= 128 &&
+             data.status in ['completed', 'pending', 'refunded'] &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidFacilitySubmission(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.name is string && data.name.size() >= 3 && data.name.size() <= 140 &&
+             data.address is string && data.address.size() >= 10 && data.address.size() <= 300 &&
+             data.facilityType is string && data.facilityType.size() >= 2 && data.facilityType.size() <= 60 &&
+             data.services is string && data.services.size() >= 1 && data.services.size() <= 500 &&
+             isOptionalString(data, 'phone', 40) &&
+             data.openingHours is string && data.openingHours.size() >= 1 && data.openingHours.size() <= 80 &&
+             data.submitterName is string && data.submitterName.size() >= 2 && data.submitterName.size() <= 100 &&
+             data.submitterEmail is string && data.submitterEmail.size() >= 3 && data.submitterEmail.size() <= 160 &&
+             data.status in ['pending', 'approved'] &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidLoginActivity(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.deviceName is string && data.deviceName.size() >= 1 && data.deviceName.size() <= 120 &&
+             data.osVersion is string && data.osVersion.size() >= 1 && data.osVersion.size() <= 40 &&
+             data.appVersion is string && data.appVersion.size() >= 1 && data.appVersion.size() <= 40 &&
+             data.signInMethod is string && data.signInMethod.size() >= 1 && data.signInMethod.size() <= 60 &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    // 1. User Profiles (strict owner-only PII isolation)
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().keys().hasAll(['userId', 'fullName', 'email', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'fullName', 'email', 'phone', 'dateOfBirth', 'gender',
+                         'height', 'weight',
+                         'bloodType', 'genotype', 'organDonor', 'allergies', 'medicalConditions',
+                         'currentMedications', 'primaryDoctorContact', 'insuranceProvider',
+                         'policyNumber', 'additionalMedicalNotes', 'primaryHospitalName',
+                         'primaryHospitalNumber', 'otherMedicalInfo',
+                         'emergencyContactName', 'emergencyContactPhone', 'emergencyContactRelation',
+                         'shareLocationInSos', 'subscriptionTier', 'biometricUnlockEnabled',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidUserProfile(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidUserProfile(incoming()) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'fullName', 'phone', 'dateOfBirth', 'gender',
+                         'height', 'weight',
+                         'bloodType', 'genotype', 'organDonor', 'allergies', 'medicalConditions',
+                         'currentMedications', 'primaryDoctorContact', 'insuranceProvider',
+                         'policyNumber', 'additionalMedicalNotes', 'primaryHospitalName',
+                         'primaryHospitalNumber', 'otherMedicalInfo',
+                         'emergencyContactName', 'emergencyContactPhone', 'emergencyContactRelation',
+                         'shareLocationInSos', 'subscriptionTier', 'biometricUnlockEnabled',
+                         'updatedAt'
+                       ]);
+
+      allow delete: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+
+      match /login_activity/{activityId} {
+        allow get: if isSignedIn() && isValidId(userId) && isValidId(activityId) && request.auth.uid == userId;
+        allow list: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+
+        allow create: if isSignedIn() &&
+                         isValidId(userId) &&
+                         isValidId(activityId) &&
+                         request.auth.uid == userId &&
+                         incoming().keys().hasAll([
+                           'userId', 'deviceName', 'osVersion', 'appVersion', 'signInMethod', 'createdAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'userId', 'deviceName', 'osVersion', 'appVersion', 'signInMethod', 'createdAt'
+                         ]) &&
+                         isValidLoginActivity(incoming());
+
+        allow update: if false;
+        allow delete: if isSignedIn() && isValidId(userId) && isValidId(activityId) && request.auth.uid == userId;
+      }
+    }
+
+    // 2. Activity Summaries & Daily Logs
+    match /activities/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().keys().hasAll([
+                         'userId', 'totalRunningMiles', 'totalWalkingMiles',
+                         'totalCyclingMiles', 'totalSleepMinutes', 'activeType',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'totalRunningMiles', 'totalWalkingMiles',
+                         'totalCyclingMiles', 'totalSleepMinutes', 'activeType',
+                         'activeStartedAtMs', 'activeDistanceMiles',
+                         'lastSummary', 'lastTip', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidActivitySummary(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidActivitySummary(incoming()) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'totalRunningMiles', 'totalWalkingMiles', 'totalCyclingMiles',
+                         'totalSleepMinutes', 'activeType', 'activeStartedAtMs',
+                         'activeDistanceMiles', 'lastSummary', 'lastTip', 'updatedAt'
+                       ]);
+
+      allow delete: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+
+      match /daily/{dateKey} {
+        allow get: if isSignedIn() && isValidId(userId) && isValidId(dateKey) && request.auth.uid == userId;
+        allow list: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+
+        allow create: if isSignedIn() &&
+                         isValidId(userId) &&
+                         isValidId(dateKey) &&
+                         request.auth.uid == userId &&
+                         incoming().keys().hasAll([
+                           'userId', 'dateKey', 'runningMiles', 'walkingMiles',
+                           'cyclingMiles', 'sleepMinutes', 'createdAt', 'updatedAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'userId', 'dateKey', 'runningMiles', 'walkingMiles',
+                           'cyclingMiles', 'sleepMinutes', 'createdAt', 'updatedAt'
+                         ]) &&
+                         isValidDailyActivityLog(incoming(), dateKey);
+
+        allow update: if isSignedIn() &&
+                         isValidId(userId) &&
+                         isValidId(dateKey) &&
+                         request.auth.uid == userId &&
+                         incoming().userId == existing().userId &&
+                         incoming().dateKey == existing().dateKey &&
+                         incoming().createdAt == existing().createdAt &&
+                         isValidDailyActivityLog(incoming(), dateKey) &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'runningMiles', 'walkingMiles', 'cyclingMiles', 'sleepMinutes', 'updatedAt'
+                         ]);
+
+        allow delete: if isSignedIn() && isValidId(userId) && isValidId(dateKey) && request.auth.uid == userId;
+      }
+
+      match /sessions/{sessionId} {
+        allow get: if isSignedIn() && isValidId(userId) && isValidId(sessionId) && request.auth.uid == userId;
+        allow list: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+
+        allow create: if isSignedIn() &&
+                         isValidId(userId) &&
+                         isValidId(sessionId) &&
+                         request.auth.uid == userId &&
+                         incoming().keys().hasAll([
+                           'userId', 'activityType', 'detectedType', 'confirmationStatus',
+                           'startedAtMs', 'endedAtMs', 'activeDurationSeconds', 'pausedDurationSeconds',
+                           'distanceMiles', 'stepCount', 'averageSpeedKmh', 'autoDetected',
+                           'confidenceScore', 'createdAt', 'updatedAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'userId', 'activityType', 'detectedType', 'confirmationStatus',
+                           'startedAtMs', 'endedAtMs', 'activeDurationSeconds', 'pausedDurationSeconds',
+                           'distanceMiles', 'stepCount', 'averageSpeedKmh', 'autoDetected',
+                           'confidenceScore', 'signalSummary', 'routePointsJson',
+                           'createdAt', 'updatedAt'
+                         ]) &&
+                         isValidActivitySession(incoming());
+
+        allow update: if isSignedIn() &&
+                         isValidId(userId) &&
+                         isValidId(sessionId) &&
+                         request.auth.uid == userId &&
+                         incoming().userId == existing().userId &&
+                         incoming().detectedType == existing().detectedType &&
+                         incoming().startedAtMs == existing().startedAtMs &&
+                         incoming().endedAtMs == existing().endedAtMs &&
+                         incoming().createdAt == existing().createdAt &&
+                         isValidActivitySession(incoming()) &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'activityType', 'confirmationStatus', 'routePointsJson', 'signalSummary', 'updatedAt'
+                         ]);
+
+        allow delete: if isSignedIn() && isValidId(userId) && isValidId(sessionId) && request.auth.uid == userId;
+      }
+    }
+
+    // 3. Emergency Wallets
+    match /wallets/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().keys().hasAll([
+                         'userId', 'ngnBalanceKobo', 'totalInKobo', 'totalOutKobo',
+                         'pinConfigured', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'ngnBalanceKobo', 'totalInKobo', 'totalOutKobo',
+                         'pinConfigured', 'pinHash', 'virtualAccountBank',
+                         'virtualAccountNumber', 'virtualAccountName', 'handle',
+                         'solanaAddress', 'solBalance', 'usdcBalance',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidWalletAccount(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidWalletAccount(incoming()) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'ngnBalanceKobo', 'totalInKobo', 'totalOutKobo',
+                         'pinConfigured', 'pinHash', 'virtualAccountBank',
+                         'virtualAccountNumber', 'virtualAccountName', 'handle',
+                         'solanaAddress', 'solBalance', 'usdcBalance', 'updatedAt'
+                       ]);
+
+      allow delete: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       existing().ngnBalanceKobo == 0;
+    }
+
+    // 4. Wallet Transactions (top-level owner-scoped ledger)
+    match /wallet_transactions/{txId} {
+      allow get: if isSignedIn() && isValidId(txId) && existing().userId == request.auth.uid;
+      allow list: if isSignedIn() && resource.data.userId == request.auth.uid;
+
+      allow create: if isSignedIn() &&
+                       isValidId(txId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'txType', 'currency', 'amountMinor', 'displayAmount',
+                         'description', 'reference', 'status', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'txType', 'currency', 'amountMinor', 'displayAmount',
+                         'description', 'counterparty', 'reference', 'status',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidWalletTransaction(incoming());
+
+      // Terminal status locking: only pending -> completed/refunded allowed
+      allow update: if isSignedIn() &&
+                       isValidId(txId) &&
+                       existing().userId == request.auth.uid &&
+                       existing().status == 'pending' &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidWalletTransaction(incoming()) &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']);
+
+      allow delete: if false;
+    }
+
+    function isValidWalletHandle(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.handle is string && data.handle.size() >= 2 && data.handle.size() <= 40 &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidP2pTransfer(data) {
+      return data.senderUid is string && isValidId(data.senderUid) &&
+             data.recipientUid is string && isValidId(data.recipientUid) &&
+             data.senderUid != data.recipientUid &&
+             data.senderHandle is string && data.senderHandle.size() >= 1 && data.senderHandle.size() <= 60 &&
+             data.recipientHandle is string && data.recipientHandle.size() >= 1 && data.recipientHandle.size() <= 60 &&
+             data.amountKobo is int && data.amountKobo >= 5000 && data.amountKobo <= 100000000000 &&
+             isOptionalString(data, 'note', 120) &&
+             data.reference is string && data.reference.size() >= 3 && data.reference.size() <= 128 &&
+             data.status in ['pending', 'claimed', 'cancelled'] &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    // 5. Facility Submissions
+    match /facility_submissions/{submissionId} {
+      allow get: if isSignedIn() && isValidId(submissionId) && existing().userId == request.auth.uid;
+      allow list: if isSignedIn() && resource.data.userId == request.auth.uid;
+
+      allow create: if isSignedIn() &&
+                       isValidId(submissionId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'name', 'address', 'facilityType', 'services',
+                         'openingHours', 'submitterName', 'submitterEmail', 'status',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'name', 'address', 'facilityType', 'services',
+                         'phone', 'openingHours', 'submitterName', 'submitterEmail',
+                         'status', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().status == 'pending' &&
+                       isValidFacilitySubmission(incoming());
+
+      allow update, delete: if false;
+    }
+
+    // 6. Wallet Handles Directory (exact lookup only, no enumeration)
+    match /wallet_handles/{handleKey} {
+      allow get: if isSignedIn() && isValidId(handleKey);
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidId(handleKey) &&
+                       incoming().keys().hasAll(['userId', 'handle', 'displayName', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['userId', 'handle', 'displayName', 'createdAt', 'updatedAt']) &&
+                       isValidWalletHandle(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(handleKey) &&
+                       existing().userId == request.auth.uid &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['handle', 'displayName', 'updatedAt']) &&
+                       isValidWalletHandle(incoming());
+
+      allow delete: if isSignedIn() && isValidId(handleKey) && existing().userId == request.auth.uid;
+    }
+
+    // 7. P2P NGN Transfers (sender creates pending; recipient claims into own wallet)
+    match /p2p_transfers/{transferId} {
+      allow get: if isSignedIn() &&
+                    isValidId(transferId) &&
+                    (existing().senderUid == request.auth.uid || existing().recipientUid == request.auth.uid);
+      allow list: if isSignedIn() &&
+                     (resource.data.senderUid == request.auth.uid || resource.data.recipientUid == request.auth.uid);
+
+      allow create: if isSignedIn() &&
+                       isValidId(transferId) &&
+                       incoming().senderUid == request.auth.uid &&
+                       incoming().status == 'pending' &&
+                       incoming().keys().hasAll([
+                         'senderUid', 'recipientUid', 'senderHandle', 'recipientHandle',
+                         'amountKobo', 'reference', 'status', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'senderUid', 'recipientUid', 'senderHandle', 'recipientHandle',
+                         'amountKobo', 'note', 'reference', 'status', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidP2pTransfer(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(transferId) &&
+                       existing().status == 'pending' &&
+                       incoming().senderUid == existing().senderUid &&
+                       incoming().recipientUid == existing().recipientUid &&
+                       incoming().amountKobo == existing().amountKobo &&
+                       incoming().reference == existing().reference &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']) &&
+                       ((existing().recipientUid == request.auth.uid && incoming().status == 'claimed') ||
+                        (existing().senderUid == request.auth.uid && incoming().status == 'cancelled')) &&
+                       isValidP2pTransfer(incoming());
+
+      allow delete: if false;
+    }
+  }
+}

@@ -1,0 +1,4409 @@
+[
+  {
+    "id": "rs-217",
+    "name": "University of Port-Harcourt Teaching Hospital",
+    "type": "Specialist Center",
+    "address": "East West Road , Choba.",
+    "state": "Rivers",
+    "latitude": 4.865,
+    "longitude": 6.915,
+    "phone": "08102398932",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Maternity",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rv_rsuth",
+    "name": "Rivers State University Teaching Hospital (RSUTH)",
+    "type": "Hospital",
+    "address": "Harley Street, Old GRA, Port Harcourt, Rivers",
+    "state": "Rivers",
+    "latitude": 4.7825,
+    "longitude": 7.0091,
+    "phone": "+2348037744112",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Maternity & OB-GYN",
+      "Trauma Unit",
+      "Cardiology"
+    ]
+  },
+  {
+    "id": "rv_kelvin_clinic",
+    "name": "New GRA Family & Urgent Clinic",
+    "type": "Clinic",
+    "address": "22 Tombia Extension, New GRA, Port Harcourt, Rivers",
+    "state": "Rivers",
+    "latitude": 4.8211,
+    "longitude": 6.9935,
+    "phone": "+2348096655443",
+    "openingHours": "24/7",
+    "services": [
+      "Urgent Care",
+      "Antenatal",
+      "Pediatrics",
+      "Outpatient Consults"
+    ]
+  },
+  {
+    "id": "rv_healthplus_ph",
+    "name": "Garden City Pharmacy & Wellness",
+    "type": "Pharmacy",
+    "address": "115 Aba Road, Port Harcourt, Rivers",
+    "state": "Rivers",
+    "latitude": 4.8156,
+    "longitude": 7.0185,
+    "phone": "+2348051199220",
+    "openingHours": "Mon-Sun 8:00 AM - 10:00 PM",
+    "services": [
+      "Prescriptions",
+      "Immunizations",
+      "Glucose & BP Checks",
+      "Supplements"
+    ]
+  },
+  {
+    "id": "rv_union_diag",
+    "name": "Union Diagnostic & Clinical Services",
+    "type": "Diagnostic Center",
+    "address": "48 Olu Obasanjo Road, Port Harcourt, Rivers",
+    "state": "Rivers",
+    "latitude": 4.8042,
+    "longitude": 7.0018,
+    "phone": "+2348039900112",
+    "openingHours": "Mon-Sat 7:00 AM - 6:00 PM",
+    "services": [
+      "MRI",
+      "CT Scan",
+      "Mammography",
+      "Comprehensive Lab Panel"
+    ]
+  },
+  {
+    "id": "rv_bright_dental",
+    "name": "GRA Bright Smile Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "14 Sani Abacha Road, GRA Phase 3, Port Harcourt, Rivers",
+    "state": "Rivers",
+    "latitude": 4.8241,
+    "longitude": 6.9901,
+    "phone": "+2348092233114",
+    "openingHours": "Mon-Sat 8:30 AM - 5:30 PM",
+    "services": [
+      "Cleaning & Polishing",
+      "Crowns",
+      "Oral Surgery",
+      "Orthodontics"
+    ]
+  },
+  {
+    "id": "rv_clearview_optical",
+    "name": "ClearView Eye & Optical Center",
+    "type": "Optical Center",
+    "address": "89 Stadium Road, Port Harcourt, Rivers",
+    "state": "Rivers",
+    "latitude": 4.8321,
+    "longitude": 7.0174,
+    "phone": "+2348023344991",
+    "openingHours": "Mon-Sat 8:30 AM - 5:30 PM",
+    "services": [
+      "Eye Testing",
+      "Designer Frames",
+      "Glaucoma Screening"
+    ]
+  },
+  {
+    "id": "rv_atlas_physio",
+    "name": "Port Harcourt Spine & Physiotherapy",
+    "type": "Physiotherapy Clinic",
+    "address": "7 Evo Road, GRA Phase 2, Port Harcourt, Rivers",
+    "state": "Rivers",
+    "latitude": 4.8194,
+    "longitude": 7.0005,
+    "phone": "+2348184433221",
+    "openingHours": "Mon-Fri 8:00 AM - 5:30 PM",
+    "services": [
+      "Physical Therapy",
+      "Sports Injury Rehab",
+      "Post-Stroke Therapy"
+    ]
+  },
+  {
+    "id": "rs-1",
+    "name": "Acron Medical Consultants",
+    "type": "Hospital",
+    "address": "NO1, ACRON AVENUE, BEHIND 28 STADIUM ROAD, G.R.A. PHASE IV, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.824,
+    "longitude": 7.033,
+    "phone": "07036612370",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-2",
+    "name": "Austine Rapha Clinic and Maternity",
+    "type": "Hospital",
+    "address": "Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.777,
+    "longitude": 7.013,
+    "phone": "08064288002",
+    "openingHours": "24/7",
+    "services": [
+      "Maternity",
+      "General Consultation",
+      "Pediatrics",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-3",
+    "name": "Bechs Specialist Hospital",
+    "type": "Hospital",
+    "address": "33, Psychiatric Hospital Road, Rumuigbo, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.845,
+    "longitude": 7.001,
+    "phone": "08033130523",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Care",
+      "Surgery",
+      "Mental Health Support"
+    ]
+  },
+  {
+    "id": "rs-4",
+    "name": "Corban Medicals Limited",
+    "type": "Hospital",
+    "address": "22, 5th Street, Elekahia Housing Estate, Port harcourt, Rivers State",
+    "state": "Rivers",
+    "latitude": 4.801,
+    "longitude": 7.022,
+    "phone": "08079485422",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-5",
+    "name": "Datta Medical Centre Limited",
+    "type": "Hospital",
+    "address": "4/5 EZE tata close Atali in Eneka-Iguwurta Road opposite Rosoco filling Station ,Close Tank bus",
+    "state": "Rivers",
+    "latitude": 4.888,
+    "longitude": 6.985,
+    "phone": "08033566185",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-6",
+    "name": "First Rivers Hospital",
+    "type": "Hospital",
+    "address": "7/9 Old Aba Road, Rumuomasi/250 Aba Expressway PortHarcourt.",
+    "state": "Rivers",
+    "latitude": 4.821,
+    "longitude": 7.045,
+    "phone": "08158493600",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Surgery",
+      "Diagnostics",
+      "Specialist Consultation"
+    ]
+  },
+  {
+    "id": "rs-7",
+    "name": "Kendox Medical Centre",
+    "type": "Hospital",
+    "address": "7, Moses Chinda Avenue, off 194 Old Refinery Road, Elelenwon, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.828,
+    "longitude": 7.081,
+    "phone": "09028115777",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Maternity",
+      "Pediatrics",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-8",
+    "name": "New Heights Consultants",
+    "type": "Hospital",
+    "address": "Plot 200, Rumuogba Estate by Bridge Bustop Beside Genesis GuestHouse Rumuogba",
+    "state": "Rivers",
+    "latitude": 4.839,
+    "longitude": 7.039,
+    "phone": "07038738215",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Specialist Consultation",
+      "Health Checkups",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-9",
+    "name": "Pearl Clinics And Maternity",
+    "type": "Hospital",
+    "address": "4 Manilla Pepple Street, D-line, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.795,
+    "longitude": 7.014,
+    "phone": "08064904995",
+    "openingHours": "24/7",
+    "services": [
+      "Maternity",
+      "Gynecology",
+      "Pediatrics",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-10",
+    "name": "Providence Clinic And Maternity",
+    "type": "Hospital",
+    "address": "11, Railway Road, Behind Nitel, D-Line, PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.794,
+    "longitude": 7.011,
+    "phone": "08135175063",
+    "openingHours": "24/7",
+    "services": [
+      "Maternity",
+      "General Consultation",
+      "Emergency Care",
+      "Vaccinations"
+    ]
+  },
+  {
+    "id": "rs-11",
+    "name": "Raziela Specialist Clinic",
+    "type": "Hospital",
+    "address": "7, William Ajikere Street, Stadium Road, PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.822,
+    "longitude": 7.031,
+    "phone": "+2349081275164",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Specialist Consultation",
+      "Diagnostics",
+      "Minor Procedures"
+    ]
+  },
+  {
+    "id": "rs-12",
+    "name": "Sonabel Medical Centre- Orazi",
+    "type": "Hospital",
+    "address": "No 14, Owabie Road, Mile 4 Market Road, Off Ikwere Road, Orazi PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.835,
+    "longitude": 6.995,
+    "phone": "08038674379",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Pharmacy",
+      "Laboratory Services"
+    ]
+  },
+  {
+    "id": "rs-13",
+    "name": "Esteem Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "42, Isioko Street, D-Line",
+    "state": "Rivers",
+    "latitude": 4.798,
+    "longitude": 7.018,
+    "phone": "08182858721",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Whitening",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "rs-14",
+    "name": "Beracca Eye Clinic Limited- Port harcourt",
+    "type": "Optical Center",
+    "address": "9, Rumuogba Estate Portharcourt by Genesis Bustop",
+    "state": "Rivers",
+    "latitude": 4.84,
+    "longitude": 7.04,
+    "phone": "08136915301",
+    "openingHours": "Mon-Fri 8am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Vision Therapy"
+    ]
+  },
+  {
+    "id": "rs-15",
+    "name": "C and C Ophthalmics Limited",
+    "type": "Optical Center",
+    "address": "41, King Perekule street, GRA phase 2 , PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.825,
+    "longitude": 7.018,
+    "phone": "+2348153653341",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Ophthalmic Surgery",
+      "Designer Frames",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-16",
+    "name": "Fimat Eye Clinic",
+    "type": "Optical Center",
+    "address": "40, NTA Road Mgbuoba PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.855,
+    "longitude": 7.01,
+    "phone": "07032897011",
+    "openingHours": "Mon-Fri 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-17",
+    "name": "Clean Springs Specialist Hospital",
+    "type": "Hospital",
+    "address": "10, Marina close, Woji Estate road, PH",
+    "state": "Rivers",
+    "latitude": 4.815,
+    "longitude": 7.075,
+    "phone": "08025798283",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Consultation",
+      "Surgery",
+      "Emergency Care",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-18",
+    "name": "Meridian Hospital",
+    "type": "Hospital",
+    "address": "21 IGBOKWE STREET, D/LINE,PORT HARCOURT, RIVERS STATE",
+    "state": "Rivers",
+    "latitude": 4.796,
+    "longitude": 7.015,
+    "phone": "08082826030",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Surgery",
+      "Maternity",
+      "Pediatrics",
+      "ICU"
+    ]
+  },
+  {
+    "id": "rs-19",
+    "name": "Pamo Clinics And Hospital",
+    "type": "Hospital",
+    "address": "NO 300 ABA ROAD, RUMUOMASI PORT HARCOURT.",
+    "state": "Rivers",
+    "latitude": 4.823,
+    "longitude": 7.046,
+    "phone": "09035807595",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Specialist Care"
+    ]
+  },
+  {
+    "id": "rs-20",
+    "name": "Mindaid Hospital",
+    "type": "Hospital",
+    "address": "No. 8 rumuogba estate road, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.838,
+    "longitude": 7.041,
+    "phone": "8099637777",
+    "openingHours": "24/7",
+    "services": [
+      "Mental Health",
+      "Psychiatric Care",
+      "Counseling",
+      "Rehabilitation"
+    ]
+  },
+  {
+    "id": "rs-21",
+    "name": "Paragon Clinics And Imaging",
+    "type": "Hospital",
+    "address": "96, Stadium Road, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.821,
+    "longitude": 7.032,
+    "phone": "08086666361",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Imaging",
+      "Diagnostics",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-22",
+    "name": "Shawsand Medical Centre",
+    "type": "Hospital",
+    "address": "KM 14, PORTHARCOURT-ABA EXPRESSWAY",
+    "state": "Rivers",
+    "latitude": 4.87,
+    "longitude": 7.09,
+    "phone": "08181898220",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-23",
+    "name": "ST. Catherine's Specialist Hospital -Rivers",
+    "type": "Hospital",
+    "address": "14, TRANS WOJI ROAD, WOJI PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.814,
+    "longitude": 7.076,
+    "phone": "09087830739",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Care",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-24",
+    "name": "Tehilah Children Hospital",
+    "type": "Hospital",
+    "address": "10A MAXWELL ADOKI STREET OFF PETER ODILI ROAD PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.802,
+    "longitude": 7.051,
+    "phone": "08134047140",
+    "openingHours": "24/7",
+    "services": [
+      "Pediatrics",
+      "Neonatal Care",
+      "Emergency Care",
+      "Vaccinations"
+    ]
+  },
+  {
+    "id": "rs-25",
+    "name": "Ultimate Specialist Clinic And Hospital",
+    "type": "Hospital",
+    "address": "NO 67, ROYAL AVENUE, OFF PETER ODILI, ABULOMA-OKURU LINK ROAD, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.782,
+    "longitude": 7.042,
+    "phone": "08091040434",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Care",
+      "Surgery",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-26",
+    "name": "Sonabel Medical Centre - Eleme",
+    "type": "Hospital",
+    "address": "15 Trailer Park, Old Onne Road, Ejamah, Eleme",
+    "state": "Rivers",
+    "latitude": 4.778,
+    "longitude": 7.152,
+    "phone": "07065381930",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Pharmacy",
+      "Laboratory Services"
+    ]
+  },
+  {
+    "id": "rs-27",
+    "name": "VISION CARE EYE CLINIC",
+    "type": "Optical Center",
+    "address": "PLOT 131/132, STADIUM ROAD, RUMUOMASI, PORT HARCOURT, RIVERS STATE.",
+    "state": "Rivers",
+    "latitude": 4.82,
+    "longitude": 7.03,
+    "phone": "08034928210",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Vision Therapy"
+    ]
+  },
+  {
+    "id": "rs-28",
+    "name": "Bona Specialist dental and Implant Center- Port Harcourt",
+    "type": "Dental Clinic",
+    "address": "DR. PETER ODILI ROAD, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.801,
+    "longitude": 7.05,
+    "phone": "08033129073",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Implants",
+      "Dental Surgery",
+      "Cosmetic Dentistry",
+      "Dental Checkup"
+    ]
+  },
+  {
+    "id": "rs-29",
+    "name": "Atinu Critical Care Hospital",
+    "type": "Hospital",
+    "address": "296 REFINERY ROAD, ELELENWON",
+    "state": "Rivers",
+    "latitude": 4.829,
+    "longitude": 7.082,
+    "phone": "8038469013",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "ICU",
+      "Critical Care",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-30",
+    "name": "Cumi Medical Centre",
+    "type": "Hospital",
+    "address": "2, LIFT UP CLOSE, OFF EZEGBAKAGBAKA ROAD, WOJI, PORT HARCOURT, RIVERS.",
+    "state": "Rivers",
+    "latitude": 4.816,
+    "longitude": 7.077,
+    "phone": "08103198838",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-31",
+    "name": "Green Care Medical Consultants",
+    "type": "Hospital",
+    "address": "15 E W WORLU ROAD,AFTER OGOLOGO ROAD, OFF OBIWALI ROAD RUMUIGBO PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.846,
+    "longitude": 7.002,
+    "phone": "08064697006",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Specialist Consultation",
+      "General Medicine",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-32",
+    "name": "Ofure Specialist",
+    "type": "Hospital",
+    "address": "PLOT 65 OKPORO ROAD BEHIND ECOBANK OFF ABA ROAD ARTILLERY",
+    "state": "Rivers",
+    "latitude": 4.832,
+    "longitude": 7.048,
+    "phone": "08033101214",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Care",
+      "Surgery",
+      "Emergency Care",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-33",
+    "name": "Rehoboth Specialist Hospital- Port Harcourt",
+    "type": "Hospital",
+    "address": "2, WINNERS WAY, OFF AFAM STREET, D/LINE, PORT HARCOURT, RIVERS.",
+    "state": "Rivers",
+    "latitude": 4.793,
+    "longitude": 7.016,
+    "phone": "08037800151",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Care",
+      "Surgery",
+      "Maternity",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-34",
+    "name": "3-J Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "PLOT 101, EAST-WEST ROAD, RUMUODARA, P/H",
+    "state": "Rivers",
+    "latitude": 4.86,
+    "longitude": 7.01,
+    "phone": "08071557277",
+    "openingHours": "Mon-Fri 9am-6pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "rs-35",
+    "name": "CYNARD EYE CLINIC - TRANS AMADI PHC",
+    "type": "Optical Center",
+    "address": "PLOT 85/86 FHA, PETER ODILI ROAD, TRANS AMADI, PORT HARCOURT, RIVERS",
+    "state": "Rivers",
+    "latitude": 4.803,
+    "longitude": 7.052,
+    "phone": "07062728573",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-36",
+    "name": "CYNARD EYE CLINIC - WOJI PHC",
+    "type": "Optical Center",
+    "address": "PLOT 6 , CLOSE 4 ONUOKOLO LAYOUT TRANSWOJI ROAD WOJI , PORT HARCOURT, RIVERS.",
+    "state": "Rivers",
+    "latitude": 4.813,
+    "longitude": 7.078,
+    "phone": "07013493248",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-37",
+    "name": "Dominion Optometry Clinic",
+    "type": "Optical Center",
+    "address": "NO 8 OLD ABA ROAD RUMUOGBA PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.83,
+    "longitude": 7.04,
+    "phone": "08035365554",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-38",
+    "name": "The Ophthalmic Specialists",
+    "type": "Optical Center",
+    "address": "37, WOJI ROAD, GRA PHASE 2, PORT HARCOURT, RIVERS.",
+    "state": "Rivers",
+    "latitude": 4.812,
+    "longitude": 7.024,
+    "phone": "08058958555",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Ophthalmic Surgery",
+      "Specialist Eye Care"
+    ]
+  },
+  {
+    "id": "rs-39",
+    "name": "Vonnie Vision Eye Care Consultants",
+    "type": "Optical Center",
+    "address": "CLOSE 8, PLOT 2B ELEKAHIA HOUSING ESTATE,opposite liberation stadium, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.802,
+    "longitude": 7.023,
+    "phone": "08033414967",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-40",
+    "name": "JOSPHINNS EYE CLINIC",
+    "type": "Optical Center",
+    "address": "NO 14 KHANA STREET DLINE OFF OLU OBASANJO ROAD PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.797,
+    "longitude": 7.016,
+    "phone": "07035360969",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-41",
+    "name": "Hilton Clinics",
+    "type": "Hospital",
+    "address": "2 EJIKWU WIKE CLOSE, OFF ADA GEORGE BY WHIMPEY, ROAD, MILE 4, PORT HARCOURT.",
+    "state": "Rivers",
+    "latitude": 4.84,
+    "longitude": 6.99,
+    "phone": "07089029932",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-42",
+    "name": "Heroeland Specialist Hospital",
+    "type": "Hospital",
+    "address": "17 UNITY AVENUE RUMUOKWUTA, BY PIN PLACE, NTA ROAD",
+    "state": "Rivers",
+    "latitude": 4.85,
+    "longitude": 7.01,
+    "phone": "07063274003",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-43",
+    "name": "Life Forte Specialist Hospital",
+    "type": "Hospital",
+    "address": "3 ORLU-WOSU STREET, OFF UOE ROAD, RUMUOLUMENI, PORT HARCOURT, RIVERS STATE",
+    "state": "Rivers",
+    "latitude": 4.77,
+    "longitude": 6.95,
+    "phone": "07034462808",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-44",
+    "name": "Best Smilez Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "4 NZIMIRO STREET, OLD GRA",
+    "state": "Rivers",
+    "latitude": 4.79,
+    "longitude": 7.01,
+    "phone": "08101344144",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Cosmetic Dentistry"
+    ]
+  },
+  {
+    "id": "rs-45",
+    "name": "Cimbak Dental Clinic - Rumuogba",
+    "type": "Dental Clinic",
+    "address": "No. 1, Nwankpa close ( Beside Savvy Sunny Suites ), off Okporo road, Rumuogba, Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.84,
+    "longitude": 7.04,
+    "phone": "08186374954",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-46",
+    "name": "Princess Medical Center(Signature)",
+    "type": "Hospital",
+    "address": "No 5 Ndabros street Nkpogu Transamadi",
+    "state": "Rivers",
+    "latitude": 4.8,
+    "longitude": 7.06,
+    "phone": "09062968351",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-47",
+    "name": "Shield Specialist Hospital Limited",
+    "type": "Hospital",
+    "address": "Plot4, Close D, Peace Valley Estate Transwoji Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.81,
+    "longitude": 7.08,
+    "phone": "08033194541",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-48",
+    "name": "Total Care Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "274 EVENT PLACE , 111 AIRPORT ROAD OPP. MOBIL FILLING STATION BY ELIOZU RD RUMUODOMANYA",
+    "state": "Rivers",
+    "latitude": 4.87,
+    "longitude": 7.0,
+    "phone": "08085059961",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Dental Checkup",
+      "Family Dentistry",
+      "Teeth Cleaning"
+    ]
+  },
+  {
+    "id": "rs-49",
+    "name": "Opti- Vue Eyecare Ltd",
+    "type": "Optical Center",
+    "address": "3 IGBODO STREET, OLD GRA PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.79,
+    "longitude": 7.02,
+    "phone": "08139257808",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-50",
+    "name": "Truvision Limited, Portharcourt",
+    "type": "Optical Center",
+    "address": "112, ABA RD, GARRISON",
+    "state": "Rivers",
+    "latitude": 4.81,
+    "longitude": 7.02,
+    "phone": "07041813675",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-51",
+    "name": "Opti-care eye clinic",
+    "type": "Optical Center",
+    "address": "plot 19 stadium road",
+    "state": "Rivers",
+    "latitude": 4.82,
+    "longitude": 7.03,
+    "phone": "08055065093",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-52",
+    "name": "Perfect Sight Eye Centre",
+    "type": "Optical Center",
+    "address": "80 Stadium road",
+    "state": "Rivers",
+    "latitude": 4.82,
+    "longitude": 7.031,
+    "phone": "08036050236",
+    "openingHours": "Mon-Fri 8am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Vision Therapy"
+    ]
+  },
+  {
+    "id": "rs-53",
+    "name": "Springs Medical Services Portharcourt",
+    "type": "Hospital",
+    "address": "458 IKWERRE ROAD,KALA B/STOP,RUMEPIRIKOM,P/HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.84,
+    "longitude": 7.01,
+    "phone": "08030891309",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-54",
+    "name": "Garland Hospital",
+    "type": "Hospital",
+    "address": "no 2 Okporo road Rumuehinwo,Housing Estate Rukpokwu opp Divine Power Ministry",
+    "state": "Rivers",
+    "latitude": 4.88,
+    "longitude": 6.99,
+    "phone": "08038842065",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-55",
+    "name": "Sterling Specialist Clinic",
+    "type": "Hospital",
+    "address": "5 King Jaja Street Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.78,
+    "longitude": 7.01,
+    "phone": "08185645145",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Consultation",
+      "General Medicine",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-56",
+    "name": "Oasis specialist hospital-Port Harcourt.",
+    "type": "Hospital",
+    "address": "plot 1,block 2 ,Federal Housing Estate, Rumuodumanya",
+    "state": "Rivers",
+    "latitude": 4.87,
+    "longitude": 7.01,
+    "phone": "08150643160",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-57",
+    "name": "Morning Star Eye Clinic",
+    "type": "Optical Center",
+    "address": "67 Rumuola Road Gittele Drew House",
+    "state": "Rivers",
+    "latitude": 4.82,
+    "longitude": 7.03,
+    "phone": "07031685045",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-58",
+    "name": "Purple ice Consults",
+    "type": "Dental Clinic",
+    "address": "16 East west Road",
+    "state": "Rivers",
+    "latitude": 4.86,
+    "longitude": 7.02,
+    "phone": "08036694777",
+    "openingHours": "By Appointment",
+    "services": [
+      "Dental Consultation",
+      "Teeth Whitening"
+    ]
+  },
+  {
+    "id": "rs-59",
+    "name": "Total Care Dental Care",
+    "type": "Dental Clinic",
+    "address": "Big Treat Mall, no 1 Stadium Road opp Air Force Base",
+    "state": "Rivers",
+    "latitude": 4.82,
+    "longitude": 7.029,
+    "phone": "08085059961",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Dental Checkup",
+      "Family Dentistry",
+      "Teeth Cleaning"
+    ]
+  },
+  {
+    "id": "rs-60",
+    "name": "Garland Eye Clinic",
+    "type": "Optical Center",
+    "address": "Big Treat Shopping Mall,Rukpokwu",
+    "state": "Rivers",
+    "latitude": 4.88,
+    "longitude": 7.0,
+    "phone": "08140201170",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-61",
+    "name": "Adanta Children Hospital",
+    "type": "Hospital",
+    "address": "44 Evo Road GRA 2",
+    "state": "Rivers",
+    "latitude": 4.821,
+    "longitude": 7.021,
+    "phone": "08181839172",
+    "openingHours": "24/7",
+    "services": [
+      "Pediatrics",
+      "Neonatal Care",
+      "Emergency Care",
+      "Vaccinations"
+    ]
+  },
+  {
+    "id": "rs-62",
+    "name": "Castle Clinic",
+    "type": "Hospital",
+    "address": "7b Shell Location Road off Rumuola road",
+    "state": "Rivers",
+    "latitude": 4.822,
+    "longitude": 7.022,
+    "phone": "084 666 282",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Emergency Care",
+      "Health Checkups",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-63",
+    "name": "Magnum Nuvon Medical Centre",
+    "type": "Hospital",
+    "address": "18 Canon Ndu Street Elelenwo",
+    "state": "Rivers",
+    "latitude": 4.823,
+    "longitude": 7.023,
+    "phone": "09095430838",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-64",
+    "name": "Shiloh Medical Care",
+    "type": "Hospital",
+    "address": "15 Jetty road Abuloma",
+    "state": "Rivers",
+    "latitude": 4.761,
+    "longitude": 7.041,
+    "phone": "2348060095763",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-65",
+    "name": "Sight way Eye care and optical services limited",
+    "type": "Optical Center",
+    "address": "Emerald plaza sterling/pharmacy junction Akpajo-Peter Odili link Road gbalagam woji",
+    "state": "Rivers",
+    "latitude": 4.811,
+    "longitude": 7.061,
+    "phone": "8076794242",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-66",
+    "name": "Cova Care Specialist Hospital and Endoscopy Centre",
+    "type": "Hospital",
+    "address": "No 8 Main Street, off Farm Road 2 G.U AKE Road Eliozu",
+    "state": "Rivers",
+    "latitude": 4.871,
+    "longitude": 6.991,
+    "phone": "08182731100",
+    "openingHours": "24/7",
+    "services": [
+      "Endoscopy",
+      "Specialist Consultation",
+      "Emergency Care",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-67",
+    "name": "NOXFORD HOSPITAL LIMITED",
+    "type": "Hospital",
+    "address": "Plot 96 tom inko-tariah avenue, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.812,
+    "longitude": 7.012,
+    "phone": "08035089086",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-68",
+    "name": "ANSETT DIAGNOSTIC HOSPITAL LTD",
+    "type": "Hospital",
+    "address": "9 New Layout Drive , Oginigba, Trans-amadi",
+    "state": "Rivers",
+    "latitude": 4.813,
+    "longitude": 7.043,
+    "phone": "08149455836",
+    "openingHours": "24/7",
+    "services": [
+      "Diagnostics",
+      "Imaging",
+      "Laboratory Services",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-69",
+    "name": "Niger Optical-Emenike",
+    "type": "Optical Center",
+    "address": "18 Emenike Street",
+    "state": "Rivers",
+    "latitude": 4.792,
+    "longitude": 7.013,
+    "phone": "08118919460",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-70",
+    "name": "Niger Optical-Rumuibekwe",
+    "type": "Optical Center",
+    "address": "Rumuibekwe Opposite Shell Quarters, PH",
+    "state": "Rivers",
+    "latitude": 4.833,
+    "longitude": 7.034,
+    "phone": "08118919459",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-71",
+    "name": "Myra Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "Close 2 ,Block 8B Elekahia Estate Ph",
+    "state": "Rivers",
+    "latitude": 4.804,
+    "longitude": 7.025,
+    "phone": "07064311568",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-72",
+    "name": "RAPHA PHYSIOTHERAPY CLINIC",
+    "type": "Physiotherapy Clinic",
+    "address": "36 ELIOPARANWO ROAD OFF ADA GEORGE ROAD",
+    "state": "Rivers",
+    "latitude": 4.844,
+    "longitude": 6.986,
+    "phone": "08136183371",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Physical Therapy",
+      "Rehabilitation",
+      "Sports Injury",
+      "Post-operative care"
+    ]
+  },
+  {
+    "id": "rs-73",
+    "name": "HEALTH WISE HOSPITAL",
+    "type": "Hospital",
+    "address": "3 Benin Street Dline ph",
+    "state": "Rivers",
+    "latitude": 4.795,
+    "longitude": 7.017,
+    "phone": "08130660041",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups",
+      "Wellness"
+    ]
+  },
+  {
+    "id": "rs-74",
+    "name": "MORNING STAR HOSPITAL",
+    "type": "Hospital",
+    "address": "19/21 Isiokpo Street Dline",
+    "state": "Rivers",
+    "latitude": 4.796,
+    "longitude": 7.018,
+    "phone": "08036717364",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-75",
+    "name": "BETHESDA FAMILY HOSPITAL",
+    "type": "Hospital",
+    "address": "Plot 18 Eastern By pass",
+    "state": "Rivers",
+    "latitude": 4.787,
+    "longitude": 7.047,
+    "phone": "08104547100",
+    "openingHours": "24/7",
+    "services": [
+      "Family Medicine",
+      "Maternity",
+      "Pediatrics",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-76",
+    "name": "MORNING STAR HOSPITAL ( ONNE )",
+    "type": "Hospital",
+    "address": "95 Harbour Road",
+    "state": "Rivers",
+    "latitude": 4.718,
+    "longitude": 7.158,
+    "phone": "08182695544",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-77",
+    "name": "Mina's Urological /Specialist Hospital",
+    "type": "Hospital",
+    "address": "House 25, Road 6, Freedom Estate off Sars Road",
+    "state": "Rivers",
+    "latitude": 4.881,
+    "longitude": 6.989,
+    "phone": "08168399287",
+    "openingHours": "24/7",
+    "services": [
+      "Urology",
+      "Specialist Consultation",
+      "Surgery",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-78",
+    "name": "WESTHILL HOSPITAL",
+    "type": "Hospital",
+    "address": "4 Wogu street Dline",
+    "state": "Rivers",
+    "latitude": 4.799,
+    "longitude": 7.019,
+    "phone": "08159072963",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-79",
+    "name": "OPTI VUE",
+    "type": "Optical Center",
+    "address": "11 Igbodo Street Old GRA",
+    "state": "Rivers",
+    "latitude": 4.789,
+    "longitude": 7.021,
+    "phone": "08139257808",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-80",
+    "name": "Platinum premier Medical Center",
+    "type": "Hospital",
+    "address": "4 Fimie(tere-ama)road off Abuloma road",
+    "state": "Rivers",
+    "latitude": 4.771,
+    "longitude": 7.043,
+    "phone": "09098227965",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-81",
+    "name": "ONNE MEDICAL CENTER",
+    "type": "Hospital",
+    "address": "Harbour Road Onne",
+    "state": "Rivers",
+    "latitude": 4.719,
+    "longitude": 7.159,
+    "phone": "08067158834",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-82",
+    "name": "Rivportals Hospital",
+    "type": "Hospital",
+    "address": "Agbeta Road opp Seven Day Adventist Onne",
+    "state": "Rivers",
+    "latitude": 4.72,
+    "longitude": 7.16,
+    "phone": "08080128353",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-83",
+    "name": "Anuzi Eye Clinic",
+    "type": "Optical Center",
+    "address": "189 old refinery road elelenwo opposite primary care centre in Elelenwo roundabout junction",
+    "state": "Rivers",
+    "latitude": 4.827,
+    "longitude": 7.083,
+    "phone": "08034215669",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-84",
+    "name": "HEALTHBRIDGE MEDICAL CONSULTANTS",
+    "type": "Hospital",
+    "address": "Flat 1/A-B Abacha Road GRA Phase 3",
+    "state": "Rivers",
+    "latitude": 4.826,
+    "longitude": 7.019,
+    "phone": "08095216350",
+    "openingHours": "By Appointment",
+    "services": [
+      "Specialist Consultation",
+      "General Medicine",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-85",
+    "name": "CEDAR EYE CLINIC",
+    "type": "Optical Center",
+    "address": "Flat 1/A-B Abacha Road GRA Phase 3",
+    "state": "Rivers",
+    "latitude": 4.827,
+    "longitude": 7.02,
+    "phone": "08037778803",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-86",
+    "name": "NOBSAMS HOSPITAL",
+    "type": "Hospital",
+    "address": "44 Trans-amadi Oginigba",
+    "state": "Rivers",
+    "latitude": 4.814,
+    "longitude": 7.044,
+    "phone": "08182132215",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-87",
+    "name": "GOSHEN CLINIC",
+    "type": "Hospital",
+    "address": "No 8 close 8 Elekahia Estate",
+    "state": "Rivers",
+    "latitude": 4.805,
+    "longitude": 7.026,
+    "phone": "08097982090",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Emergency Care",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-88",
+    "name": "THE EYE SURGERY AND LASSER CENTRE",
+    "type": "Optical Center",
+    "address": "#5 Obanoban Street, Off Evo Road, GRA phase 2",
+    "state": "Rivers",
+    "latitude": 4.822,
+    "longitude": 7.023,
+    "phone": "8033125646",
+    "openingHours": "By Appointment",
+    "services": [
+      "Eye Surgery",
+      "Laser Vision Correction",
+      "Specialist Eye Care"
+    ]
+  },
+  {
+    "id": "rs-89",
+    "name": "AMAZING GRACE CLINIC",
+    "type": "Clinic",
+    "address": "Unity Close, behind Divine Power Ministry Airport Road Rumuodumanya",
+    "state": "Rivers",
+    "latitude": 4.872,
+    "longitude": 7.011,
+    "phone": "08115503321",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "First Aid",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-90",
+    "name": "DANFERD SPECIALIST HOSPITAL",
+    "type": "Hospital",
+    "address": "246 Ada George Road",
+    "state": "Rivers",
+    "latitude": 4.845,
+    "longitude": 6.987,
+    "phone": "09095941831",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-91",
+    "name": "OLIVET CLINIC",
+    "type": "Hospital",
+    "address": "18 EDE STREET OGBUNABALI",
+    "state": "Rivers",
+    "latitude": 4.815,
+    "longitude": 7.015,
+    "phone": "08037058579",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Maternity",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-92",
+    "name": "PREMIUM PHYSIOTHERAY AND DIAGNOSTICS LTD",
+    "type": "Physiotherapy Clinic",
+    "address": "16 AWKA STREET BESIDE FRSC ABA ROAD PH",
+    "state": "Rivers",
+    "latitude": 4.816,
+    "longitude": 7.026,
+    "phone": "08035472879",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Physical Therapy",
+      "Rehabilitation",
+      "Diagnostics",
+      "Sports Injury"
+    ]
+  },
+  {
+    "id": "rs-93",
+    "name": "ATLANTIC MEDICAL CENTRE",
+    "type": "Hospital",
+    "address": "76C EMEKUKU STREET DLINE",
+    "state": "Rivers",
+    "latitude": 4.797,
+    "longitude": 7.019,
+    "phone": "08189145220",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-94",
+    "name": "WELLNESS HOSPITALS AND DIAGNOSTICS LIMITED",
+    "type": "Hospital",
+    "address": "317 Old Refinery Road Elelenwo Akpajo",
+    "state": "Rivers",
+    "latitude": 4.828,
+    "longitude": 7.084,
+    "phone": "08086892620",
+    "openingHours": "24/7",
+    "services": [
+      "Wellness",
+      "Health Checkups",
+      "Diagnostics",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-95",
+    "name": "PLATINUM EYE CARE",
+    "type": "Optical Center",
+    "address": "4 Chief Nwuke Street by Bewac Junction Trans amadi",
+    "state": "Rivers",
+    "latitude": 4.815,
+    "longitude": 7.045,
+    "phone": "08177770139",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-96",
+    "name": "ASHFORD & PATRICE CLINIC LTD",
+    "type": "Hospital",
+    "address": "3B MANNILLA PEPPLE STREET DLINE",
+    "state": "Rivers",
+    "latitude": 4.796,
+    "longitude": 7.013,
+    "phone": "08173858266",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Emergency Care",
+      "Minor Procedures"
+    ]
+  },
+  {
+    "id": "rs-97",
+    "name": "ST. MARTINS HOSPITAL",
+    "type": "Hospital",
+    "address": "62 Stadium road",
+    "state": "Rivers",
+    "latitude": 4.823,
+    "longitude": 7.033,
+    "phone": "08028056241",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-98",
+    "name": "ZITADEL MEDICALS AND DIAGNOSTICS( RIVERS)",
+    "type": "Hospital",
+    "address": "58 PROF OKUJAGU ROAD OFF TRANS AMADI",
+    "state": "Rivers",
+    "latitude": 4.816,
+    "longitude": 7.046,
+    "phone": "8150584388",
+    "openingHours": "24/7",
+    "services": [
+      "Diagnostics",
+      "Imaging",
+      "Laboratory Services",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-99",
+    "name": "EBONY HOSPITAL",
+    "type": "Hospital",
+    "address": "9 EBONY/ORAZI ROAD",
+    "state": "Rivers",
+    "latitude": 4.836,
+    "longitude": 6.996,
+    "phone": "08038737300",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-100",
+    "name": "HEBGREEN DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "19 Afam street Dline",
+    "state": "Rivers",
+    "latitude": 4.794,
+    "longitude": 7.017,
+    "phone": "08034186722",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-101",
+    "name": "SOPHIKE MEDICAL CENTRE",
+    "type": "Hospital",
+    "address": "Plot 9 Road 7 Federal Housing Estate off Peter Odili Road, Transamadi",
+    "state": "Rivers",
+    "latitude": 4.805,
+    "longitude": 7.055,
+    "phone": "+2348025814113",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-102",
+    "name": "LAVINDA EYE SPECIALISTHOSPITAL AND LASSER CENTRE",
+    "type": "Optical Center",
+    "address": "3 Omobu Close, off Campbell Avenue by Somitel Hotel, off Dr. Peter Odili Road, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.806,
+    "longitude": 7.056,
+    "phone": "08144477840",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Surgery",
+      "Laser Vision Correction",
+      "Specialist Eye Care",
+      "Eye Examination"
+    ]
+  },
+  {
+    "id": "rs-103",
+    "name": "ZITADEL DENTAL CLINIC( RIVERS)",
+    "type": "Dental Clinic",
+    "address": "58 PROF OKUJAGU ROAD OFF TRANS AMADI",
+    "state": "Rivers",
+    "latitude": 4.817,
+    "longitude": 7.047,
+    "phone": "07038759990",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "rs-104",
+    "name": "Krystal Optics - GRA PH",
+    "type": "Optical Center",
+    "address": "89 king Perekule street,GRA PH",
+    "state": "Rivers",
+    "latitude": 4.826,
+    "longitude": 7.026,
+    "phone": "07011162583",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-105",
+    "name": "Krystal Optics - Ikwerre",
+    "type": "Optical Center",
+    "address": "8 Ikwerre road,PH",
+    "state": "Rivers",
+    "latitude": 4.786,
+    "longitude": 7.006,
+    "phone": "08086660536",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-106",
+    "name": "Krystal Optics -SparMall Portharcourt",
+    "type": "Optical Center",
+    "address": "Spar mall, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.834,
+    "longitude": 7.035,
+    "phone": "08086660535",
+    "openingHours": "Mon-Sun 10am-8pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-107",
+    "name": "Contemporary Dental Clinic- Rivers",
+    "type": "Dental Clinic",
+    "address": "61,Aba road(near Govt craft centre) Portharcourt River state",
+    "state": "Rivers",
+    "latitude": 4.818,
+    "longitude": 7.028,
+    "phone": "8091429169",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Cosmetic Dentistry"
+    ]
+  },
+  {
+    "id": "rs-108",
+    "name": "Photizo Eye clinic",
+    "type": "Optical Center",
+    "address": "Plot 33 Eastern bypass Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.788,
+    "longitude": 7.048,
+    "phone": "08038853154",
+    "openingHours": "Mon-Fri 8am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-109",
+    "name": "ST. HARRISON HOSPITAL",
+    "type": "Hospital",
+    "address": "8A OLD REFINERY ROAD AKPAJO",
+    "state": "Rivers",
+    "latitude": 4.829,
+    "longitude": 7.099,
+    "phone": "08137503997",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-110",
+    "name": "STEVENSON MEDICARE HOSPITAL",
+    "type": "Hospital",
+    "address": "28 IWOWARI AVENUE BY AEROPLANE DRIVE TRANSAMADI",
+    "state": "Rivers",
+    "latitude": 4.819,
+    "longitude": 7.049,
+    "phone": "08177448250",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-111",
+    "name": "RIDCOL HOSPITAL (IGWURUTA)",
+    "type": "Hospital",
+    "address": "OPP STEMCO CONSTRUCTION COMPANY GREATER PH IGWURUTA-ALI",
+    "state": "Rivers",
+    "latitude": 4.931,
+    "longitude": 7.011,
+    "phone": "08103228468",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-112",
+    "name": "RIDCOL HOSPITAL (DLINE)",
+    "type": "Hospital",
+    "address": "26 EMEKUKU STREET DLINE",
+    "state": "Rivers",
+    "latitude": 4.798,
+    "longitude": 7.021,
+    "phone": "09064174977",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-113",
+    "name": "DE-ROCA MISSION HOSPITAL",
+    "type": "Hospital",
+    "address": "1 CHIEF DOUGLAS STREET BY LORD P HOTEL ROAD OFF IGWURUTA-ENEKA ROAD IGWURUTA",
+    "state": "Rivers",
+    "latitude": 4.932,
+    "longitude": 7.012,
+    "phone": "08142604771",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Maternity",
+      "Community Health",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-114",
+    "name": "WHYTEVILLE DENTAL CLINIC AND BRACES CENTRE",
+    "type": "Dental Clinic",
+    "address": "9 STADIUM ROAD BY NOVOTEL HOTEL",
+    "state": "Rivers",
+    "latitude": 4.824,
+    "longitude": 7.034,
+    "phone": "07037136672",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Orthodontics (Braces)",
+      "Dental Checkup",
+      "Cosmetic Dentistry"
+    ]
+  },
+  {
+    "id": "rs-115",
+    "name": "OPTOVILLE EYE CARE",
+    "type": "Optical Center",
+    "address": "DIAMOND HOUSE, 620 IKWERRE ROAD, OPPOSITE M.C.C, RUMUIGBO",
+    "state": "Rivers",
+    "latitude": 4.846,
+    "longitude": 7.007,
+    "phone": "08036686875",
+    "openingHours": "Mon-Sat 8am-7pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-116",
+    "name": "ROS DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "NO. 5 AGUDAMA STREET, D/LINE",
+    "state": "Rivers",
+    "latitude": 4.799,
+    "longitude": 7.022,
+    "phone": "08033403536",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-117",
+    "name": "DEXCEL EYE CENTER",
+    "type": "Optical Center",
+    "address": "24 STADIUM ROAD",
+    "state": "Rivers",
+    "latitude": 4.825,
+    "longitude": 7.035,
+    "phone": "08162444444",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Specialist Eye Care",
+      "Glasses"
+    ]
+  },
+  {
+    "id": "rs-118",
+    "name": "FIRST DOMINION MANDATE HOSPITAL",
+    "type": "Hospital",
+    "address": "OMPADEC ROAD OFF AIRPORT OMUNOBO IGWURUTA",
+    "state": "Rivers",
+    "latitude": 4.933,
+    "longitude": 7.013,
+    "phone": "07082174998",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-119",
+    "name": "RAMBOD EYE CLINIC",
+    "type": "Optical Center",
+    "address": "5 Agudama street Dline",
+    "state": "Rivers",
+    "latitude": 4.8,
+    "longitude": 7.023,
+    "phone": "08033093808",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-120",
+    "name": "MUJE CLINIC LTD",
+    "type": "Hospital",
+    "address": "1 Chinyere Ihunwo Close, Rumuesara Eneka",
+    "state": "Rivers",
+    "latitude": 4.89,
+    "longitude": 6.99,
+    "phone": "07018226871",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-121",
+    "name": "ST.JUDE MEDICAL CLINIC",
+    "type": "Hospital",
+    "address": "40 OLD REFINERY ROAD ELELNWO",
+    "state": "Rivers",
+    "latitude": 4.827,
+    "longitude": 7.085,
+    "phone": "08109826952",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-122",
+    "name": "DOCTORS MEDIVILLE HOSPITAL",
+    "type": "Hospital",
+    "address": "4 CHIEF EJIMS STREET RUMUOMASI, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.825,
+    "longitude": 7.045,
+    "phone": "8122678934",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-123",
+    "name": "ST MARGT CLINICAL SERVICES",
+    "type": "Hospital",
+    "address": "2 BENSON STREET MGBUOSIMINI ,RUMUEME AGIP",
+    "state": "Rivers",
+    "latitude": 4.815,
+    "longitude": 6.995,
+    "phone": "08183120286",
+    "openingHours": "24/7",
+    "services": [
+      "Clinical Services",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-124",
+    "name": "PHAREZ SPRING WELLNESS CENTRE",
+    "type": "Physiotherapy Clinic",
+    "address": "1 MARGISTRATE COURT ROAD FOT/FLT ROAD ONNE BESIDE MODEL PRIMARY HEALTH CENTRE",
+    "state": "Rivers",
+    "latitude": 4.717,
+    "longitude": 7.157,
+    "phone": "08063756245",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Wellness",
+      "Physiotherapy",
+      "Rehabilitation"
+    ]
+  },
+  {
+    "id": "rs-125",
+    "name": "DANIC VISIONS EYE CARE (IWOFE ROAD)",
+    "type": "Optical Center",
+    "address": "56 iwofe Rd adjacent pepperoni off Ada George/Iwofe Junction Rumuepirikon",
+    "state": "Rivers",
+    "latitude": 4.83,
+    "longitude": 6.97,
+    "phone": "08104235760",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-126",
+    "name": "DANIC VISIONS EYE CARE(Spring branch)",
+    "type": "Optical Center",
+    "address": "Mall flora Sars Road off Obiri Ikwerre rd",
+    "state": "Rivers",
+    "latitude": 4.882,
+    "longitude": 6.992,
+    "phone": "8104240186",
+    "openingHours": "Mon-Sat 10am-7pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-127",
+    "name": "HEALTHCREST SPECIALIST HOSPITAL",
+    "type": "Hospital",
+    "address": "34 Mbonu Street D/Line",
+    "state": "Rivers",
+    "latitude": 4.8,
+    "longitude": 7.025,
+    "phone": "7030587967",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-128",
+    "name": "NEW MILE ONE HOSPITAL",
+    "type": "Hospital",
+    "address": "15 Emenike street Mile 1 Diobu",
+    "state": "Rivers",
+    "latitude": 4.793,
+    "longitude": 7.014,
+    "phone": "08132184968",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-129",
+    "name": "GBEYE HOSPITAL( OMOKU)",
+    "type": "Hospital",
+    "address": "16 Ahaoda Road Omoku, Ogba/Egbema/Ndoni L.G.A, Rivers State.",
+    "state": "Rivers",
+    "latitude": 5.34,
+    "longitude": 6.65,
+    "phone": "08038736693",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-130",
+    "name": "ST MARTINS DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "62 Stadium road",
+    "state": "Rivers",
+    "latitude": 4.823,
+    "longitude": 7.034,
+    "phone": "08129917699",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "rs-131",
+    "name": "ETHEL DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "18 Trans woji road Elelenwo",
+    "state": "Rivers",
+    "latitude": 4.828,
+    "longitude": 7.086,
+    "phone": "08032014035",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-132",
+    "name": "ST. PETERS CLINIC ( BONNY)",
+    "type": "Hospital",
+    "address": "19 New layout Bonny River State",
+    "state": "Rivers",
+    "latitude": 4.45,
+    "longitude": 7.16,
+    "phone": "08065857149",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-133",
+    "name": "NAF REFERENCE HOSPITAL",
+    "type": "Hospital",
+    "address": "Naf Reference hospital Rumomasi Airforce Base",
+    "state": "Rivers",
+    "latitude": 4.82,
+    "longitude": 7.04,
+    "phone": "08065174744",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Military Health"
+    ]
+  },
+  {
+    "id": "rs-134",
+    "name": "DELTA SPECIALIST HOSPITAL",
+    "type": "Hospital",
+    "address": "69 HOSPITAL ROAD BONNY",
+    "state": "Rivers",
+    "latitude": 4.46,
+    "longitude": 7.17,
+    "phone": "07061529750",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-135",
+    "name": "GENERATIONS SPECIALIST HOSPITAL",
+    "type": "Hospital",
+    "address": "7 Habitat Drive along NTA-Choba road, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.855,
+    "longitude": 6.955,
+    "phone": "08037099224",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-136",
+    "name": "Mizpah Medical Centre",
+    "type": "Hospital",
+    "address": "PLOT 54, FIRST ROAD, OFF LNG ROAD, AMADI-AMA RESIDENTIAL LAYOUT, AMADI-AMA.",
+    "state": "Rivers",
+    "latitude": 4.78,
+    "longitude": 7.03,
+    "phone": "08061381943",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-137",
+    "name": "PEARLMINE EYE CARE",
+    "type": "Optical Center",
+    "address": "AKC PLAZA 59 MARKET ROAD ,RUMUOMASI",
+    "state": "Rivers",
+    "latitude": 4.822,
+    "longitude": 7.042,
+    "phone": "07069301040",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-138",
+    "name": "BAREKE MEMORIAL HOSPITAL",
+    "type": "Hospital",
+    "address": "No.6 Afrique Close Opposite Emma Dominion School East west Road, Rumuekini Rivers State.",
+    "state": "Rivers",
+    "latitude": 4.875,
+    "longitude": 6.975,
+    "phone": "08140604303",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-139",
+    "name": "PERFECT IMAGE EYE CARE",
+    "type": "Optical Center",
+    "address": "Inside Image Diagnostics, 9b Eligbam road off rumuola road",
+    "state": "Rivers",
+    "latitude": 4.824,
+    "longitude": 7.024,
+    "phone": "08036495521",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-140",
+    "name": "TRUE SMILE DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "50 WOJI ROAD BESIDE THE RAILWAY WOJI, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.811,
+    "longitude": 7.071,
+    "phone": "08062894930",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Cosmetic Dentistry"
+    ]
+  },
+  {
+    "id": "rs-141",
+    "name": "TRUE SMILE DENTAL CLINIC ( BONNY ISLAND)",
+    "type": "Dental Clinic",
+    "address": "WILBROSROAD OPPOSITE CHRISTMAS APOSTOLIC CHURCH BONNY ISLAND",
+    "state": "Rivers",
+    "latitude": 4.451,
+    "longitude": 7.161,
+    "phone": "08162525607",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "rs-142",
+    "name": "ENVISION EYE CLINIC",
+    "type": "Optical Center",
+    "address": "50 Mbaonu Street Dline portharcourt",
+    "state": "Rivers",
+    "latitude": 4.798,
+    "longitude": 7.02,
+    "phone": "08038411326",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-143",
+    "name": "ST CHARLES SURGERY",
+    "type": "Hospital",
+    "address": "Akiama Rd, Bonny",
+    "state": "Rivers",
+    "latitude": 4.452,
+    "longitude": 7.162,
+    "phone": "08038660720",
+    "openingHours": "24/7",
+    "services": [
+      "Surgery",
+      "Emergency Care",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-144",
+    "name": "SONABEL EYE CLINIC",
+    "type": "Optical Center",
+    "address": "No 14, Owabie Road, Mile 4 Market Road, Off Ikwere Road, Orazi PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.835,
+    "longitude": 6.995,
+    "phone": "08038674379",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-145",
+    "name": "SONABEL DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "No 14, Owabie Road, Mile 4 Market Road, Off Ikwere Road, Orazi PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.835,
+    "longitude": 6.995,
+    "phone": "08038674379",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-146",
+    "name": "OLIVET EYE CLINIC",
+    "type": "Optical Center",
+    "address": "No.312 Ikwerre rd mile 4 Rumueme Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.83,
+    "longitude": 6.98,
+    "phone": "08036979384",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-147",
+    "name": "FORNNEX EYE CLINIC",
+    "type": "Optical Center",
+    "address": "94 OBI-WALI ROAD RIVERS STATE",
+    "state": "Rivers",
+    "latitude": 4.84,
+    "longitude": 7.0,
+    "phone": "08104213028",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-148",
+    "name": "C GREEN EYE CARE CENTER",
+    "type": "Optical Center",
+    "address": "129 NTA ROAD MGBUOBA PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.856,
+    "longitude": 7.011,
+    "phone": "08089868286",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-149",
+    "name": "GBEYE HOSPITAL (AHOADA)",
+    "type": "Hospital",
+    "address": "52 OMOKU ROAD OPP CONOIL FILLING STATION AHOADA",
+    "state": "Rivers",
+    "latitude": 5.08,
+    "longitude": 6.65,
+    "phone": "08121515134",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-150",
+    "name": "GBEYE HOSPITAL ( PORTHARCOURT)",
+    "type": "Hospital",
+    "address": "4 Destiny drive, behind Tonino filling station off Eliopranwo road Ada George PH",
+    "state": "Rivers",
+    "latitude": 4.846,
+    "longitude": 6.988,
+    "phone": "08103138388",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-151",
+    "name": "TRUVINE SPECIALIST HOSPITAL",
+    "type": "Hospital",
+    "address": "No 3 Omuokpor farm road ,Airport road by NEPA Transformer opp Hydropec filling station,school road junction Igwuruta Ali",
+    "state": "Rivers",
+    "latitude": 4.934,
+    "longitude": 7.014,
+    "phone": "+2348033413772",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-152",
+    "name": "DIVINE TOUCH SPECIALIST HOSPITAL",
+    "type": "Hospital",
+    "address": "129 NTA ROAD MGBUOBA PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.857,
+    "longitude": 7.012,
+    "phone": "08036725098",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-153",
+    "name": "PAN OJ CLINIC",
+    "type": "Hospital",
+    "address": "68 MISSION ROAD BONNY ISLAND",
+    "state": "Rivers",
+    "latitude": 4.453,
+    "longitude": 7.163,
+    "phone": "+2348136168260",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-154",
+    "name": "BEULAH SPECIALIST HOSPITAL",
+    "type": "Hospital",
+    "address": "No 11 Wobo road Rumuolumeni, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.771,
+    "longitude": 6.951,
+    "phone": "08150768762",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-155",
+    "name": "IMMANUEL LIFE DIALYSIS CENTRE",
+    "type": "Clinic",
+    "address": "31 ISIOKPO STREET, OPPOSITE THE FOOTBALL FIELD, D/LINE, PORT HARCOURT, RIVERS STATE",
+    "state": "Rivers",
+    "latitude": 4.797,
+    "longitude": 7.021,
+    "phone": "08033411192",
+    "openingHours": "Mon-Sat 8am-6pm",
+    "services": [
+      "Dialysis",
+      "Nephrology",
+      "Specialist Care"
+    ]
+  },
+  {
+    "id": "rs-156",
+    "name": "HEALTHBRIDGE EYE CLINIC",
+    "type": "Optical Center",
+    "address": "PLOTF1/A-B ABACHA ROAD GRA PHASE 3 PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.828,
+    "longitude": 7.021,
+    "phone": "09087688505",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-157",
+    "name": "Prestige Hospital and Maternity Ltd",
+    "type": "Hospital",
+    "address": "Plot 3 Elijiji Street opposite Shining Light Fast food Rukpokwu Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.881,
+    "longitude": 7.001,
+    "phone": "07039272126",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Maternity",
+      "General Consultation",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-158",
+    "name": "DOXA EYE CLINIC",
+    "type": "Optical Center",
+    "address": "319 Aba road opp mtn office oil mill , portharcourt",
+    "state": "Rivers",
+    "latitude": 4.83,
+    "longitude": 7.05,
+    "phone": "08027426558",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-159",
+    "name": "NOBLE MEDICAL CONSULTANTS AND FERTILITY CENTRE",
+    "type": "Hospital",
+    "address": "2, Love close, off Odaranwere road, opp Larritel Hotels, Mgbuoba, Port Harcourt, Rivers state.",
+    "state": "Rivers",
+    "latitude": 4.858,
+    "longitude": 7.013,
+    "phone": "09035098070",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Fertility",
+      "Specialist Consultation",
+      "Gynecology"
+    ]
+  },
+  {
+    "id": "rs-160",
+    "name": "PENNUEL EYE CLINIC",
+    "type": "Optical Center",
+    "address": "278 PH/ABA EXPRESS WAY OPPOSITE SHELL RESIDENTIAL AREA PORTHARCOURT",
+    "state": "Rivers",
+    "latitude": 4.831,
+    "longitude": 7.051,
+    "phone": "08137211918",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-161",
+    "name": "ORTHOPLAST SURGICAL CONSULTANT LIMITED",
+    "type": "Hospital",
+    "address": "2 JUMBO CLOSE OFF NWOGU STREET RUMOMASI PORTHARCOURT",
+    "state": "Rivers",
+    "latitude": 4.826,
+    "longitude": 7.046,
+    "phone": "08107118182",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Orthopedic Surgery",
+      "Surgical Consultation"
+    ]
+  },
+  {
+    "id": "rs-162",
+    "name": "OBANI CLINIC",
+    "type": "Hospital",
+    "address": "77B WOJI ROAD, G.R.A PHASE II, PORT HARCOURT, RIVERS STATE, NIGERIA",
+    "state": "Rivers",
+    "latitude": 4.813,
+    "longitude": 7.025,
+    "phone": "08097740867",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-163",
+    "name": "STERLING DENTAL CLINIC Woji",
+    "type": "Dental Clinic",
+    "address": "18 Chief Tony Chukwu Street Off Alcon Road Off Circular Road Woji Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.812,
+    "longitude": 7.072,
+    "phone": "08036122239",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-164",
+    "name": "STERLING DENTAL CLINICS -ELEKAHIA",
+    "type": "Dental Clinic",
+    "address": "26 Stadium Road, Elekahia, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.826,
+    "longitude": 7.036,
+    "phone": "08036122239",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-165",
+    "name": "ALPHONSO HOSPITAL",
+    "type": "Hospital",
+    "address": "18 ELELENWO-WOJI ROAD ELELENWO PORTHARCOURT",
+    "state": "Rivers",
+    "latitude": 4.829,
+    "longitude": 7.089,
+    "phone": "08099249657",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-166",
+    "name": "ST MARY MOTHER OF MERCY HOSPITAL",
+    "type": "Hospital",
+    "address": "68 Ogbatai road Woji Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.814,
+    "longitude": 7.074,
+    "phone": "09055651362",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Maternity",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-167",
+    "name": "PAN OJ EYE CLINIC",
+    "type": "Optical Center",
+    "address": "68 MISSION ROAD BONNY ISLAND",
+    "state": "Rivers",
+    "latitude": 4.454,
+    "longitude": 7.164,
+    "phone": "08066769705",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-168",
+    "name": "ULTIMATE SPECIALIST DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "NO 67, ROYAL AVENUE, OFF PETER ODILI, ABULOMA-OKURU LINK ROAD, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.783,
+    "longitude": 7.043,
+    "phone": "09041458864",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Specialist Dentistry"
+    ]
+  },
+  {
+    "id": "rs-169",
+    "name": "Beulah Clinic and Diagnostic Centre",
+    "type": "Hospital",
+    "address": "Ula-Upata road, Ahoada",
+    "state": "Rivers",
+    "latitude": 5.09,
+    "longitude": 6.66,
+    "phone": "08035005783",
+    "openingHours": "24/7",
+    "services": [
+      "Diagnostics",
+      "General Consultation",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-170",
+    "name": "LUXTERRA EYE CLINIC",
+    "type": "Optical Center",
+    "address": "Suite 22, Hilltop Plaza, off Elitor Junction, Trans-Woji road, Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.815,
+    "longitude": 7.075,
+    "phone": "08163899902",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-171",
+    "name": "STAR FITNESS GYM",
+    "type": "Gym",
+    "address": "STAR FITNESS STUDIO 17, RUMUIBEKWE ROAD P.H. RIVERS STATE",
+    "state": "Rivers",
+    "latitude": 4.835,
+    "longitude": 7.035,
+    "phone": "9030001928",
+    "openingHours": "Mon-Sat 6am-9pm",
+    "services": [
+      "Weight Training",
+      "Cardio Equipment",
+      "Personal Training",
+      "Aerobics"
+    ]
+  },
+  {
+    "id": "rs-172",
+    "name": "AUSPRON EYE CLINIC",
+    "type": "Optical Center",
+    "address": "Diamond Plaza Opposite Elimgbu Primary School Obio-Akpor Rivers State",
+    "state": "Rivers",
+    "latitude": 4.876,
+    "longitude": 7.026,
+    "phone": "08035441000",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-173",
+    "name": "MIMA DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "2/4 Raymond Morgan Street, Rainbow Town, opp Eterna fuel station, Peter Odili Road, Trans-Amadi/PH",
+    "state": "Rivers",
+    "latitude": 4.79,
+    "longitude": 7.03,
+    "phone": "08037089106",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-174",
+    "name": "Standardcare Health Solution",
+    "type": "Hospital",
+    "address": "32 Khana street D/line Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.798,
+    "longitude": 7.018,
+    "phone": "08036690820",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-175",
+    "name": "Kasomene Faith City Hospital",
+    "type": "Hospital",
+    "address": "5 Shell Location road off Iwofe , Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.831,
+    "longitude": 6.971,
+    "phone": "08037235980",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-176",
+    "name": "Bariel Medical Center",
+    "type": "Hospital",
+    "address": "Km 5, EAST-WEST EXPRESSWAY, ALETO, ELEME - PH RIVERS STATE",
+    "state": "Rivers",
+    "latitude": 4.78,
+    "longitude": 7.1,
+    "phone": "09087484877",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-177",
+    "name": "FAMO CLINIC",
+    "type": "Hospital",
+    "address": "11 Egbe Street Alesa Eleme, Rivers state",
+    "state": "Rivers",
+    "latitude": 4.781,
+    "longitude": 7.101,
+    "phone": "08033136898",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-178",
+    "name": "Lotag Eye Clinic",
+    "type": "Optical Center",
+    "address": "274 Event Center, 111 Airport road Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.871,
+    "longitude": 7.001,
+    "phone": "09034769911",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-179",
+    "name": "Heritage Medicare Hospital",
+    "type": "Hospital",
+    "address": "Plot 3 Heritage Avenue , Ndubuisi Estate by Afam road Oyigbo, Rivers state",
+    "state": "Rivers",
+    "latitude": 4.88,
+    "longitude": 7.13,
+    "phone": "08061687299",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-180",
+    "name": "Anchor Hospital",
+    "type": "Hospital",
+    "address": "Km 15 Eleme junction, Port harcourt",
+    "state": "Rivers",
+    "latitude": 4.83,
+    "longitude": 7.09,
+    "phone": "8038698731",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-181",
+    "name": "Denovo Hospital",
+    "type": "Hospital",
+    "address": "No 3 Denovo Close by Mofigo Filling Station Off Eneka Rukpokwu Road,Port Harcourt Rivers State",
+    "state": "Rivers",
+    "latitude": 4.891,
+    "longitude": 6.991,
+    "phone": "09131884828",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-182",
+    "name": "STAR FITNESS SPA",
+    "type": "Spa",
+    "address": "STAR FITNESS STUDIO 17, RUMUIBEKWE ROAD P.H. RIVERS STATE",
+    "state": "Rivers",
+    "latitude": 4.835,
+    "longitude": 7.035,
+    "phone": "9030001928",
+    "openingHours": "Mon-Sun 10am-9pm",
+    "services": [
+      "Massage",
+      "Sauna",
+      "Steam Room",
+      "Beauty Treatments"
+    ]
+  },
+  {
+    "id": "rs-183",
+    "name": "Go Wellness Fitness center ( Portharcourt)",
+    "type": "Gym",
+    "address": "23/25 Nembe Road, Rumuibekwe housing estate, PortHarcourt.",
+    "state": "Rivers",
+    "latitude": 4.836,
+    "longitude": 7.036,
+    "phone": "07088368274",
+    "openingHours": "Mon-Sat 6am-9pm",
+    "services": [
+      "Weight Training",
+      "Cardio Equipment",
+      "Personal Training",
+      "Wellness Programs"
+    ]
+  },
+  {
+    "id": "rs-184",
+    "name": "Go Wellness Spa ( Portharcourt)",
+    "type": "Spa",
+    "address": "23/25 Nembe Road, Rumuibekwe housing estate, PortHarcourt.",
+    "state": "Rivers",
+    "latitude": 4.836,
+    "longitude": 7.036,
+    "phone": "07088368274",
+    "openingHours": "Mon-Sun 10am-8pm",
+    "services": [
+      "Massage",
+      "Facials",
+      "Body Treatments",
+      "Sauna"
+    ]
+  },
+  {
+    "id": "rs-185",
+    "name": "Pristine Eye Care Limited",
+    "type": "Optical Center",
+    "address": "Plot 12 Timothy Lane Rumuola Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.825,
+    "longitude": 7.025,
+    "phone": "8089442646",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-186",
+    "name": "Clarisage Medical Consults",
+    "type": "Hospital",
+    "address": "21 Hospital Road, Ahoada Town, Ahoada East L.G.A, Rivers State",
+    "state": "Rivers",
+    "latitude": 5.081,
+    "longitude": 6.651,
+    "phone": "08064863206",
+    "openingHours": "By Appointment",
+    "services": [
+      "Specialist Consultation",
+      "General Medicine",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-187",
+    "name": "Main Vision Eye Clinic",
+    "type": "Optical Center",
+    "address": "Ejims Plaza ,13 Trans amadi layout Rumuobiakani, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.816,
+    "longitude": 7.036,
+    "phone": "07063694853",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Vision Therapy"
+    ]
+  },
+  {
+    "id": "rs-188",
+    "name": "Amazon Eye Clinic",
+    "type": "Optical Center",
+    "address": "3 Covenant Estate, behind shell Residential area Rumuokwurusi , portharcourt",
+    "state": "Rivers",
+    "latitude": 4.832,
+    "longitude": 7.052,
+    "phone": "09025517303",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-189",
+    "name": "April Hospital",
+    "type": "Hospital",
+    "address": "300B Uniport Road Ozuoba Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.861,
+    "longitude": 6.961,
+    "phone": "08038848178",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-190",
+    "name": "Smile Evolution Dental clinic",
+    "type": "Dental Clinic",
+    "address": "No 4 Amadi-ama Industrial layout Transamadi Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.782,
+    "longitude": 7.032,
+    "phone": "08103558548",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Cosmetic Dentistry"
+    ]
+  },
+  {
+    "id": "rs-191",
+    "name": "Ponyx Hospital",
+    "type": "Hospital",
+    "address": "plot 26 Presidential Estate road GRA 3 Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.828,
+    "longitude": 7.028,
+    "phone": "08120958409",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-192",
+    "name": "Health Fountains Hospital",
+    "type": "Hospital",
+    "address": "77 NTA road opp Akpor Grammer School Ozuoba, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.852,
+    "longitude": 7.013,
+    "phone": "08118911805",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups",
+      "Wellness"
+    ]
+  },
+  {
+    "id": "rs-193",
+    "name": "LINSOLAR EYE CLINIC",
+    "type": "Optical Center",
+    "address": "14 NTA/OZUOBA ROAD ADJACENT TO TIMELESS SUPER STORES",
+    "state": "Rivers",
+    "latitude": 4.853,
+    "longitude": 7.014,
+    "phone": "08037085800",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-194",
+    "name": "Soft touch physiotherapy",
+    "type": "Physiotherapy Clinic",
+    "address": "10 Ogwutum Avenue off NTA/Mgbuoba road Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.854,
+    "longitude": 7.015,
+    "phone": "07030619285",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Physical Therapy",
+      "Rehabilitation",
+      "Sports Injury",
+      "Post-operative care"
+    ]
+  },
+  {
+    "id": "rs-195",
+    "name": "Novelty Eye Clinic - Cumi Centre",
+    "type": "Optical Center",
+    "address": "No 2 lift up close off EZE Gbaka gbaka Woji",
+    "state": "Rivers",
+    "latitude": 4.817,
+    "longitude": 7.077,
+    "phone": "08060850758",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-196",
+    "name": "Novelty Eye Clinic - Dominion Plaza",
+    "type": "Optical Center",
+    "address": "No. 138 Eze Dr. Frank A. Eke Road. C/O CDC Woji road, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.818,
+    "longitude": 7.078,
+    "phone": "08060850758",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-197",
+    "name": "Pleasant Vision Eye Care",
+    "type": "Optical Center",
+    "address": "Suite 1 Sentels plaza opp Deeper Life church HQT Rumuodara, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.862,
+    "longitude": 7.012,
+    "phone": "08038861777",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-198",
+    "name": "Nissi Medical Centre",
+    "type": "Hospital",
+    "address": "5 Nissi lane off Ada George by open doors christian centre, Rumuchida, Obio/Akpor",
+    "state": "Rivers",
+    "latitude": 4.847,
+    "longitude": 6.989,
+    "phone": "8098108899",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Health Checkups",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-199",
+    "name": "Eagle Eye Clinic",
+    "type": "Optical Center",
+    "address": "80 Airport Road Rumuodumaya, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.872,
+    "longitude": 7.002,
+    "phone": "08064139276",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-200",
+    "name": "De-mysticare hospital",
+    "type": "Hospital",
+    "address": "5 ROAD 7 RUMUNDURU NEW LAYOUT (OFF FARM ROAD), RUMUNDURU PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.873,
+    "longitude": 6.973,
+    "phone": "08183940162",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-201",
+    "name": "Gilead Dental Specialist",
+    "type": "Dental Clinic",
+    "address": "Plot 92, Tom Inko Tariah Avenue, Rumuogba Estate, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.837,
+    "longitude": 7.037,
+    "phone": "8130551090",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Specialist Dentistry",
+      "Dental Checkup",
+      "Teeth Cleaning"
+    ]
+  },
+  {
+    "id": "rs-202",
+    "name": "Wellspring Vision Center",
+    "type": "Optical Center",
+    "address": "4 Elekahia - Rumukalagbor Link road Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.807,
+    "longitude": 7.027,
+    "phone": "08038456994",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-203",
+    "name": "URIEL I CARE HOSPITAL",
+    "type": "Hospital",
+    "address": "6 AKPAN EDET CLOSE, PANAMA ESTATE, OFF PETER ODILI ROAD, PH",
+    "state": "Rivers",
+    "latitude": 4.808,
+    "longitude": 7.058,
+    "phone": "08027033216",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Eye Care",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-204",
+    "name": "The Riverside Clinic Port Harcourt",
+    "type": "Clinic",
+    "address": "21 Habour road Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.757,
+    "longitude": 7.007,
+    "phone": "08033063834",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Health Checkups",
+      "Minor Procedures"
+    ]
+  },
+  {
+    "id": "rs-205",
+    "name": "Queen of Peace Hospital",
+    "type": "Hospital",
+    "address": "2 Nihi Street Sunlight Estate Off Incarnate Road Oyigbo.",
+    "state": "Rivers",
+    "latitude": 4.882,
+    "longitude": 7.132,
+    "phone": "08179124328",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-206",
+    "name": "Nectar Medical and Fertility Clinic",
+    "type": "Hospital",
+    "address": "House 45 Road 2 ,Mandela Estate, off SARS Road,Rumuagholu, Obio-Akpor LGA",
+    "state": "Rivers",
+    "latitude": 4.883,
+    "longitude": 6.993,
+    "phone": "09091102960",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Fertility",
+      "Specialist Consultation",
+      "Gynecology",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-207",
+    "name": "Eli Johnson Specialist Hospital",
+    "type": "Hospital",
+    "address": "3, Ahoada Street, Eli Johnson Close, Rumuibekwe Housing Estate, Rivers, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.833,
+    "longitude": 7.033,
+    "phone": "07016258566",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Specialist Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-208",
+    "name": "ALTHAHAUS MEDICALS LTD",
+    "type": "Hospital",
+    "address": "NO 122C GENERAL DIRIYAI, STREET GRA PHASE II",
+    "state": "Rivers",
+    "latitude": 4.829,
+    "longitude": 7.029,
+    "phone": "08085835207",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Diagnostics",
+      "Health Checkups",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-209",
+    "name": "View Finder Eye Clinic",
+    "type": "Optical Center",
+    "address": "Amazing grace plaza, 103 Woji road, Woji",
+    "state": "Rivers",
+    "latitude": 4.819,
+    "longitude": 7.079,
+    "phone": "07067103787",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-210",
+    "name": "Military Hospital Portharcourt",
+    "type": "Hospital",
+    "address": "Military hospital, Aba Road Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.818,
+    "longitude": 7.018,
+    "phone": "08051204337",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Military Health",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-211",
+    "name": "Spring Rose hospital",
+    "type": "Hospital",
+    "address": "Rumuagholu road, off Rumuokoro junction, Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.874,
+    "longitude": 6.994,
+    "phone": "08033407031",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Pediatrics"
+    ]
+  },
+  {
+    "id": "rs-212",
+    "name": "Sonocare Clinics",
+    "type": "Hospital",
+    "address": "2/3 Road 1 (behind Living Faith church), Eliminigwe Housing Estate Phase 3, Elelenwo, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.83,
+    "longitude": 7.091,
+    "phone": "07034199466",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Diagnostics",
+      "Ultrasound",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-213",
+    "name": "PAEDIATRIC & MATERNAL CARE HOSPITAL",
+    "type": "Hospital",
+    "address": "NO 2, IDIAGBON CLOSE, OFF IDIAGBON RD, GRA 3, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.827,
+    "longitude": 7.027,
+    "phone": "08106162746",
+    "openingHours": "24/7",
+    "services": [
+      "Pediatrics",
+      "Maternity",
+      "Neonatal Care",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-214",
+    "name": "SURE EYES CLINIC",
+    "type": "Optical Center",
+    "address": "168 Pipeline Rumuagholu, beside Orange Hotel",
+    "state": "Rivers",
+    "latitude": 4.875,
+    "longitude": 6.995,
+    "phone": "09160191333",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-215",
+    "name": "First Care Medical Services",
+    "type": "Hospital",
+    "address": "Y- JUNCTION BY M|N|-ORLU ROAD, MGBOAKARA, OFF ELIOPARANWO, OFF ADA GEORGE ROAD, PHC.",
+    "state": "Rivers",
+    "latitude": 4.848,
+    "longitude": 6.988,
+    "phone": "09039999947",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-216",
+    "name": "First Care Medical Services-Old GRA",
+    "type": "Hospital",
+    "address": "NO. 2 ASARAMA STREET, OLD G.R.A., PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.789,
+    "longitude": 7.019,
+    "phone": "09039999947",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-218",
+    "name": "BOVAN SPA",
+    "type": "Spa",
+    "address": "No 29 Rumunduru Eliowhani Road, Pure water Junction Port Harcourt, Rivers State",
+    "state": "Rivers",
+    "latitude": 4.876,
+    "longitude": 6.976,
+    "phone": "07032387331",
+    "openingHours": "Mon-Sun 10am-8pm",
+    "services": [
+      "Massage",
+      "Facials",
+      "Body Treatments",
+      "Sauna"
+    ]
+  },
+  {
+    "id": "rs-219",
+    "name": "BOVAN GYM",
+    "type": "Gym",
+    "address": "No 29 Rumunduru Eliowhani Road, Pure water Junction Port Harcourt, Rivers State",
+    "state": "Rivers",
+    "latitude": 4.876,
+    "longitude": 6.976,
+    "phone": "07032387331",
+    "openingHours": "Mon-Sat 6am-9pm",
+    "services": [
+      "Weight Training",
+      "Cardio Equipment",
+      "Personal Training",
+      "Aerobics"
+    ]
+  },
+  {
+    "id": "rs-220",
+    "name": "PATFARE HOSPITAL",
+    "type": "Hospital",
+    "address": "Km 18, Airport Road, Rukpokwu",
+    "state": "Rivers",
+    "latitude": 4.885,
+    "longitude": 7.005,
+    "phone": "08067527921",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-221",
+    "name": "Jodan Specialist Hospital",
+    "type": "Hospital",
+    "address": "No 1 Hospital Avenue , RD 12 Rumuahorlu new layout, Rumuahorlu Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.877,
+    "longitude": 6.977,
+    "phone": "08148058898",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Care",
+      "Surgery",
+      "Emergency Care",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "rs-222",
+    "name": "Physioforte Physiotherapy clinic",
+    "type": "Physiotherapy Clinic",
+    "address": "Anchor Hospital off Kilo 15 Aba/ Portharcourt expressway Eleme Junction",
+    "state": "Rivers",
+    "latitude": 4.831,
+    "longitude": 7.091,
+    "phone": "08063979967",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Physical Therapy",
+      "Rehabilitation",
+      "Sports Injury"
+    ]
+  },
+  {
+    "id": "rs-223",
+    "name": "OLIVE DENTAL CLINIC",
+    "type": "Dental Clinic",
+    "address": "187 NTA road, Mgbuoba opp Laritel",
+    "state": "Rivers",
+    "latitude": 4.858,
+    "longitude": 7.016,
+    "phone": "07089819127",
+    "openingHours": "Mon-Sat 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "rs-224",
+    "name": "Nnihi Medical Centre",
+    "type": "Hospital",
+    "address": "No 3 Ibe street Royal Estate Road One. Rumuaghorlu",
+    "state": "Rivers",
+    "latitude": 4.878,
+    "longitude": 6.978,
+    "phone": "08137077884",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-225",
+    "name": "Olunwa Medical Centre",
+    "type": "Hospital",
+    "address": "NO 4 AMADI AMA LAYOUT RAINBOW TOWN PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.784,
+    "longitude": 7.034,
+    "phone": "09086168578",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-226",
+    "name": "St Anne's Memorial Hospital",
+    "type": "Hospital",
+    "address": "NO 11 APOSTOLIC ROAD, BEHIND POLICE QUARTERS, MBANO CAMP, OYIGBO, RIVERS STATE.",
+    "state": "Rivers",
+    "latitude": 4.883,
+    "longitude": 7.133,
+    "phone": "08136790995",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "Maternity",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-227",
+    "name": "Radiance Hospital",
+    "type": "Hospital",
+    "address": "11 Birabi Street Opposite St. Jude's military Church, GRA Phase 2",
+    "state": "Rivers",
+    "latitude": 4.83,
+    "longitude": 7.03,
+    "phone": "09034156360",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-228",
+    "name": "Zinno Optometry Eye Care Centre",
+    "type": "Optical Center",
+    "address": "30 Okporo Road, Off Artillery Favour Award Shopping Mall, Suite 26, Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.833,
+    "longitude": 7.049,
+    "phone": "08053565864",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-229",
+    "name": "MORNING STAR HOSPITAL- BONNY",
+    "type": "Hospital",
+    "address": "No 75 King Perekule Street, Bonny Island Rivers state",
+    "state": "Rivers",
+    "latitude": 4.455,
+    "longitude": 7.165,
+    "phone": "09160333867",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-230",
+    "name": "El Bene hospital",
+    "type": "Hospital",
+    "address": "5 EL Bene Close, off 121 Ada George Road by OPENDOORS Church, Mile 4, Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.849,
+    "longitude": 6.99,
+    "phone": "08033167396",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-231",
+    "name": "Veckron Hospital",
+    "type": "Hospital",
+    "address": "21 Orlu Street, Majesty Estate Opposite Dominion City Church Off NTA Road, Ozuoba Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.859,
+    "longitude": 7.017,
+    "phone": "08058207689",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Pharmacy",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-232",
+    "name": "PEE FITNESS",
+    "type": "Gym",
+    "address": "#1B Golden Valley Drive By YKC Junction, Port-harcourt",
+    "state": "Rivers",
+    "latitude": 4.82,
+    "longitude": 7.07,
+    "phone": "08143204821",
+    "openingHours": "Mon-Sat 6am-9pm",
+    "services": [
+      "Weight Training",
+      "Cardio Equipment",
+      "Personal Training",
+      "Aerobics"
+    ]
+  },
+  {
+    "id": "rs-233",
+    "name": "Auxano Eye Clinic",
+    "type": "Optical Center",
+    "address": "21 old Aba Road Beside Total filling station Rumuomasi PHC",
+    "state": "Rivers",
+    "latitude": 4.823,
+    "longitude": 7.043,
+    "phone": "08033654197",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-234",
+    "name": "Blossom Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "94 Aba Road Port-Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.817,
+    "longitude": 7.027,
+    "phone": "08148063086",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings"
+    ]
+  },
+  {
+    "id": "rs-235",
+    "name": "Erlings Childrens Hospital",
+    "type": "Hospital",
+    "address": "35 NTA/ APARA LINK ROAD , OFF EAST/ WEST ROAD, RUMUIGBO NEW LAYOUT PORT HARCOURT.",
+    "state": "Rivers",
+    "latitude": 4.86,
+    "longitude": 7.018,
+    "phone": "09093729048",
+    "openingHours": "24/7",
+    "services": [
+      "Pediatrics",
+      "Neonatal Care",
+      "Emergency Care",
+      "Vaccinations"
+    ]
+  },
+  {
+    "id": "rs-236",
+    "name": "PEACE VALLEY HOSPITAL",
+    "type": "Hospital",
+    "address": "7 kwemegbu street off Ntelue road Rugbochi ,Ogbogoro",
+    "state": "Rivers",
+    "latitude": 4.87,
+    "longitude": 6.96,
+    "phone": "08037252484",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-237",
+    "name": "Pharez spring Diagnostic and wellness Hospital",
+    "type": "Hospital",
+    "address": "1 MARGISTRATE COURT ROAD FOT/FLT ROAD ONNE BESIDE MODEL PRIMARY HEALTH CENTRE",
+    "state": "Rivers",
+    "latitude": 4.717,
+    "longitude": 7.157,
+    "phone": "08066243021",
+    "openingHours": "24/7",
+    "services": [
+      "Diagnostics",
+      "Wellness",
+      "Health Checkups",
+      "Emergency Care"
+    ]
+  },
+  {
+    "id": "rs-238",
+    "name": "Pegassus Eye Clinic",
+    "type": "Optical Center",
+    "address": "Plot 6 ,Second street, Elekahia Housing Estate, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.806,
+    "longitude": 7.026,
+    "phone": "07038265617",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-239",
+    "name": "Elena Cares Hospital",
+    "type": "Hospital",
+    "address": "Chief James Jephthah by Virus crescent off Sars road Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.882,
+    "longitude": 6.992,
+    "phone": "09053126116",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-240",
+    "name": "Reliance Family Clinic - Port Harcourt",
+    "type": "Clinic",
+    "address": "No. 3 Rumuola link Road, opposite women of faith Church, port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.825,
+    "longitude": 7.025,
+    "phone": "09168342053",
+    "openingHours": "Mon-Sat 8am-7pm",
+    "services": [
+      "Family Medicine",
+      "General Consultation",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-241",
+    "name": "Sky Fitness",
+    "type": "Gym",
+    "address": "No1 Chf Chun-gewe street, opp. NNPC estate East/West rd, Aleto-Eleme",
+    "state": "Rivers",
+    "latitude": 4.781,
+    "longitude": 7.151,
+    "phone": "08068800296",
+    "openingHours": "Mon-Sat 6am-9pm",
+    "services": [
+      "Weight Training",
+      "Cardio",
+      "Personal Training",
+      "Aerobics"
+    ]
+  },
+  {
+    "id": "rs-242",
+    "name": "Mamuzo Hospitals",
+    "type": "Hospital",
+    "address": "15 Tony Chuku Street, Off Alcon Road(opposite alcon gate), off Peter Odili Road, Port Harcourt Rivers State",
+    "state": "Rivers",
+    "latitude": 4.811,
+    "longitude": 7.071,
+    "phone": "08139355826",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "rs-243",
+    "name": "Krisany Medical Services",
+    "type": "Hospital",
+    "address": "5B Asinobi /agudama street Dline",
+    "state": "Rivers",
+    "latitude": 4.801,
+    "longitude": 7.022,
+    "phone": "09137174255",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-244",
+    "name": "Belanka Children Hospital",
+    "type": "Hospital",
+    "address": "4 OASIS GARDEN ROAD, OFF GNESCOPE STREET, RUKPAKWULUSI, PORT HARCOURT",
+    "state": "Rivers",
+    "latitude": 4.877,
+    "longitude": 6.967,
+    "phone": "09036675893",
+    "openingHours": "24/7",
+    "services": [
+      "Pediatrics",
+      "Neonatal Care",
+      "Emergency Care",
+      "Vaccinations"
+    ]
+  },
+  {
+    "id": "rs-245",
+    "name": "Success Life Specialist Clinic",
+    "type": "Hospital",
+    "address": "House 5, close D Avenue, Federal Housing Estate, Agip, Rumueme, Port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.816,
+    "longitude": 6.996,
+    "phone": "07013521512",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Consultation",
+      "Emergency Care",
+      "General Medicine"
+    ]
+  },
+  {
+    "id": "rs-246",
+    "name": "Spectrum eye care",
+    "type": "Optical Center",
+    "address": "1 stadium road ( big treat building) opposite Airforce Base Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.821,
+    "longitude": 7.031,
+    "phone": "08062695052",
+    "openingHours": "Mon-Sat 9am-7pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Designer Frames"
+    ]
+  },
+  {
+    "id": "rs-247",
+    "name": "Kal Classic Hotel Gym",
+    "type": "Gym",
+    "address": "No. 18/20 Alejor, Behind Nation Plaza. Onne. Rivers State",
+    "state": "Rivers",
+    "latitude": 4.716,
+    "longitude": 7.156,
+    "phone": "07061739088",
+    "openingHours": "Mon-Sun 7am-9pm",
+    "services": [
+      "Weight Training",
+      "Cardio Equipment",
+      "Personal Training"
+    ]
+  },
+  {
+    "id": "rs-248",
+    "name": "Viandra Eye and General Consultant",
+    "type": "Optical Center",
+    "address": "No 25, Elioparanwo Road, off Wimpi, port Harcourt.",
+    "state": "Rivers",
+    "latitude": 4.845,
+    "longitude": 6.985,
+    "phone": "08098289827",
+    "openingHours": "Mon-Fri 9am-5pm",
+    "services": [
+      "Eye Examination",
+      "General Health Consultation",
+      "Glasses"
+    ]
+  },
+  {
+    "id": "rs-249",
+    "name": "Starlyke Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "443 ikwerre road opp FCMB Rumuokwuta",
+    "state": "Rivers",
+    "latitude": 4.851,
+    "longitude": 7.001,
+    "phone": "07030292955",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Fillings",
+      "Extractions"
+    ]
+  },
+  {
+    "id": "rs-250",
+    "name": "Marina Hospital",
+    "type": "Hospital",
+    "address": "Chief Odum Close , off number 1 ogbuga street Ogbumnabali, Portharcourt",
+    "state": "Rivers",
+    "latitude": 4.814,
+    "longitude": 7.014,
+    "phone": "08086669491",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-251",
+    "name": "Prisshama Eye Clinic",
+    "type": "Optical Center",
+    "address": "No. 31 Old Refinery Road, Akpajo Eleme, Rivers State",
+    "state": "Rivers",
+    "latitude": 4.828,
+    "longitude": 7.098,
+    "phone": "07062910670",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-252",
+    "name": "Beulah Eye Clinic",
+    "type": "Optical Center",
+    "address": "3 Bons Avenue Rumuogba Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.838,
+    "longitude": 7.042,
+    "phone": "07037498126",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses"
+    ]
+  },
+  {
+    "id": "rs-253",
+    "name": "C. Bennett Specialist Hospital",
+    "type": "Hospital",
+    "address": "100 Shell Location Rd, By Open Doors Church Rd, Port harcourt",
+    "state": "Rivers",
+    "latitude": 4.832,
+    "longitude": 6.972,
+    "phone": "08058128251",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Care",
+      "Emergency Care",
+      "Surgery",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-254",
+    "name": "Foundation Clinic",
+    "type": "Hospital",
+    "address": "No 1 Foundation close off palace close Omoku",
+    "state": "Rivers",
+    "latitude": 5.341,
+    "longitude": 6.651,
+    "phone": "07063640069",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Community Health"
+    ]
+  },
+  {
+    "id": "rs-255",
+    "name": "Princess Medical Center (Classic Wing)",
+    "type": "Hospital",
+    "address": "3B Ndahbros street Nkpogu, Trans Amadi",
+    "state": "Rivers",
+    "latitude": 4.801,
+    "longitude": 7.061,
+    "phone": "09062968351",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "rs-256",
+    "name": "Jesolz eye center",
+    "type": "Optical Center",
+    "address": "Plot 130 Rumuogba Housing Etstate, Old Aba Road, Opposite Miniokoro Police Station, Port-Harcourt, Rivers state",
+    "state": "Rivers",
+    "latitude": 4.839,
+    "longitude": 7.043,
+    "phone": "08064679145",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Eye Examination",
+      "Glasses",
+      "Contact Lenses",
+      "Vision Therapy"
+    ]
+  },
+  {
+    "id": "rs-257",
+    "name": "Ranez Medical Consultants",
+    "type": "Hospital",
+    "address": "18 Jessy and Jenny road off Peter Odili Tran-Amadi PortHarcourt",
+    "state": "Rivers",
+    "latitude": 4.809,
+    "longitude": 7.059,
+    "phone": "08129979837",
+    "openingHours": "By Appointment",
+    "services": [
+      "Specialist Consultation",
+      "General Medicine",
+      "Health Checkups"
+    ]
+  },
+  {
+    "id": "rs-258",
+    "name": "Almighty Favour Hospital",
+    "type": "Hospital",
+    "address": "#1B RUKPAKWULUSHI JUNCTION, EAST/WEST ROAD BY ELIOZU FLYOVER PH.",
+    "state": "Rivers",
+    "latitude": 4.872,
+    "longitude": 6.972,
+    "phone": "08034036222",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Maternity",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "rs-259",
+    "name": "Patricare Hospital",
+    "type": "Hospital",
+    "address": "48 Mgbuoshini road Agip Rumueme Port Harcourt",
+    "state": "Rivers",
+    "latitude": 4.817,
+    "longitude": 6.997,
+    "phone": "09165841103",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "rs-260",
+    "name": "Pretty Smile dental",
+    "type": "Dental Clinic",
+    "address": "18 Christy plaza NTA/Choba RD, Ozuoba by Bakery Junction Port Harcourt Rivers state, Nigeria",
+    "state": "Rivers",
+    "latitude": 4.86,
+    "longitude": 6.96,
+    "phone": "08113332093",
+    "openingHours": "Mon-Sat 9am-6pm",
+    "services": [
+      "Dental Checkup",
+      "Teeth Cleaning",
+      "Cosmetic Dentistry"
+    ]
+  }
+]

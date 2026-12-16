@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "cr-calabar-1",
+    "name": "University of Calabar Teaching Hospital (UCTH)",
+    "type": "Hospital",
+    "address": "No. 15 Road, University of Calabar Teaching Hospital, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.955,
+    "longitude": 8.3502,
+    "phone": "09168120659",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Specialist Care",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "cr-calabar-2",
+    "name": "General Hospital Calabar",
+    "type": "Hospital",
+    "address": "Mary Slessor Avenue, Efut Ekondo, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9534,
+    "longitude": 8.3361,
+    "phone": "",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-3",
+    "name": "Nigerian Navy Reference Hospital",
+    "type": "Hospital",
+    "address": "Plot 1 Archibong, Murtala Mohammed Highway, Ekorinim, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0005,
+    "longitude": 8.3338,
+    "phone": "08134461293",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Surgery",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "cr-calabar-4",
+    "name": "ASI Ukpo Hospitals",
+    "type": "Hospital",
+    "address": "4 Mary Slessor Avenue, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9554,
+    "longitude": 8.3347,
+    "phone": "07074766462",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Laboratory",
+      "Radiology",
+      "Pharmacy",
+      "Dialysis",
+      "Cancer Care",
+      "Antenatal Care",
+      "Blood Bank"
+    ]
+  },
+  {
+    "id": "cr-calabar-5",
+    "name": "UMC Hospital Calabar",
+    "type": "Hospital",
+    "address": "7 State Housing Estate Road, Atekong, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9827,
+    "longitude": 8.3382,
+    "phone": "08065981647",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Surgery",
+      "Cleft Lip and Palate Repair"
+    ]
+  },
+  {
+    "id": "cr-calabar-6",
+    "name": "St. Luke Hospital",
+    "type": "Hospital",
+    "address": "Plot 97 Ibom Layout, Ndidem Usang Iso Road, off Marian Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9676,
+    "longitude": 8.3358,
+    "phone": "08094441515",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "cr-calabar-7",
+    "name": "Arubah Specialist Hospital and Diagnostics",
+    "type": "Hospital",
+    "address": "23 Nsefik Eyo Close, off Ndidem Usang Iso Road, Marian, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9808,
+    "longitude": 8.3431,
+    "phone": "08117333332",
+    "openingHours": "24/7",
+    "services": [
+      "Emergency Care",
+      "General Consultation",
+      "Diagnostics",
+      "Laboratory",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "cr-calabar-8",
+    "name": "The Oakdome Clinic",
+    "type": "Hospital",
+    "address": "Unit B, Plot 321 Housing Estate Road, Atekong, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9831,
+    "longitude": 8.3376,
+    "phone": "08084799249",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Surgery"
+    ]
+  },
+  {
+    "id": "cr-calabar-9",
+    "name": "Bakor Medical Centre",
+    "type": "Hospital",
+    "address": "Federal Housing Estate, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0273,
+    "longitude": 8.3338,
+    "phone": "08023257855",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Maternity"
+    ]
+  },
+  {
+    "id": "cr-calabar-10",
+    "name": "Calabar Women and Children Hospital",
+    "type": "Hospital",
+    "address": "Murtala Mohammed Highway, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0346,
+    "longitude": 8.3475,
+    "phone": "08063561016",
+    "openingHours": "24/7",
+    "services": [
+      "Maternity",
+      "Antenatal Care",
+      "Pediatrics",
+      "Laboratory"
+    ]
+  },
+  {
+    "id": "cr-calabar-11",
+    "name": "13 Brigade Medical Centre",
+    "type": "Hospital",
+    "address": "Akim Barracks, Efut Ekondo, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9574,
+    "longitude": 8.3376,
+    "phone": "08138862513",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-12",
+    "name": "Federal Neuro-Psychiatric Hospital",
+    "type": "Hospital",
+    "address": "Calabar Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9537,
+    "longitude": 8.3186,
+    "phone": "09019942127",
+    "openingHours": "24/7",
+    "services": [
+      "Psychiatric Care",
+      "Mental Health Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-13",
+    "name": "Victoria Medical Centre",
+    "type": "Hospital",
+    "address": "101 Ndidem Usang Iso Road, Atekong, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9798,
+    "longitude": 8.3422,
+    "phone": "07039653362",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-14",
+    "name": "Victoria Itam Hospital",
+    "type": "Hospital",
+    "address": "76 Ediba Road, Edibe Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9832,
+    "longitude": 8.3485,
+    "phone": "08037134716",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-15",
+    "name": "Immanuel Infirmary Hospital",
+    "type": "Hospital",
+    "address": "234 Murtala Mohammed Highway, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0345,
+    "longitude": 8.3512,
+    "phone": "08056326714",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-16",
+    "name": "Luciama Memorial Hospital",
+    "type": "Hospital",
+    "address": "9 Bishop Moynagh Avenue, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0258,
+    "longitude": 8.3741,
+    "phone": "07083753733",
+    "openingHours": "Mon-Sat 24 hours",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-17",
+    "name": "Peace Medical Centre",
+    "type": "Hospital",
+    "address": "17 Efut Street, Henshaw Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9569,
+    "longitude": 8.3162,
+    "phone": "08036669406",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-18",
+    "name": "Testimony Healthcare and Surgeries",
+    "type": "Hospital",
+    "address": "Plot 392 Etta Agbor Layout, Bassey Ewa Henshaw Drive, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.956,
+    "longitude": 8.3457,
+    "phone": "08033573255",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-19",
+    "name": "Avon Healthcare Ikpeme Medical Centre",
+    "type": "Hospital",
+    "address": "18-20 Ambo Street, Edibe Edibe, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.937,
+    "longitude": 8.313,
+    "phone": "08037109005",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-20",
+    "name": "Petrous Specialist Clinic and Diagnostic Center",
+    "type": "Clinic",
+    "address": "79 Etta Agbor Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9495,
+    "longitude": 8.3377,
+    "phone": "09160185815",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "cr-calabar-21",
+    "name": "Hope Spring Clinic and Diagnostic Centre",
+    "type": "Clinic",
+    "address": "79 Etta Agbor Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9495,
+    "longitude": 8.3378,
+    "phone": "09154150802",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "cr-calabar-22",
+    "name": "Safe Hands Clinic and Maternity",
+    "type": "Clinic",
+    "address": "21 Iyata Street, Ikot Ekan Edem, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9948,
+    "longitude": 8.3356,
+    "phone": "08142170023",
+    "openingHours": "24/7",
+    "services": [
+      "Maternity",
+      "Antenatal Care",
+      "Surgery",
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-23",
+    "name": "City Clinic",
+    "type": "Clinic",
+    "address": "Marian Road, Ikot Akasuk, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0037,
+    "longitude": 8.3455,
+    "phone": "07039653362",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-24",
+    "name": "Mount Zion Medical Centre",
+    "type": "Clinic",
+    "address": "28B Yellow Duke Street, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9368,
+    "longitude": 8.3278,
+    "phone": "07034977799",
+    "openingHours": "Mon-Sat 8:00 AM - 5:00 PM",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-25",
+    "name": "Ekorinim Health Center",
+    "type": "Clinic",
+    "address": "Plot 1 Ekorinim Phase 1, IBB Way, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9741,
+    "longitude": 8.3424,
+    "phone": "08035076046",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-26",
+    "name": "Ekorinim Health Post",
+    "type": "Clinic",
+    "address": "Ekot Inin, Ekorinim, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9975,
+    "longitude": 8.3222,
+    "phone": "",
+    "openingHours": "",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-27",
+    "name": "Missions Hill Clinic and Maternity",
+    "type": "Clinic",
+    "address": "Ikot Nkebre, 8 Miles, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0597,
+    "longitude": 8.3565,
+    "phone": "08164524568",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-28",
+    "name": "Belma Clinic",
+    "type": "Clinic",
+    "address": "University Satellite Town, Esuk Atu, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9588,
+    "longitude": 8.3549,
+    "phone": "08035465138",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-29",
+    "name": "Maxicare Pharmacy",
+    "type": "Pharmacy",
+    "address": "72 IBB Way, Akim Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.96,
+    "longitude": 8.344,
+    "phone": "09064485487",
+    "openingHours": "24/7",
+    "services": [
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "cr-calabar-30",
+    "name": "Wessa Pharmacy - Ikot Ansa",
+    "type": "Pharmacy",
+    "address": "101 Murtala Mohammed Highway, Ikot Ansa, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0064,
+    "longitude": 8.3349,
+    "phone": "08033367472",
+    "openingHours": "24/7",
+    "services": [
+      "Pharmacy",
+      "Blood Pressure Check",
+      "Weight Check"
+    ]
+  },
+  {
+    "id": "cr-calabar-31",
+    "name": "Remcare Pharmacy",
+    "type": "Pharmacy",
+    "address": "14 Ekong Eta Street, Akim Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9648,
+    "longitude": 8.3388,
+    "phone": "08183560000",
+    "openingHours": "24/7",
+    "services": [
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "cr-calabar-32",
+    "name": "Maxicare Pharmacy Annex",
+    "type": "Pharmacy",
+    "address": "92 Murtala Mohammed Highway, Ikot Ekan Edem, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.996,
+    "longitude": 8.3346,
+    "phone": "08176722907",
+    "openingHours": "24/7",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-33",
+    "name": "Dulos Pharmacy",
+    "type": "Pharmacy",
+    "address": "2 Eastern Highway, opposite UNICAL Secondary School, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9531,
+    "longitude": 8.3455,
+    "phone": "08064093856",
+    "openingHours": "24/7",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-34",
+    "name": "Planhealthcare Pharmacy - Akai Effa",
+    "type": "Pharmacy",
+    "address": "142 Akai Effa Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9986,
+    "longitude": 8.354,
+    "phone": "08030967633",
+    "openingHours": "24/7",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-35",
+    "name": "Planhealthcare Pharmacy and Diagnostic Center",
+    "type": "Pharmacy",
+    "address": "98 Ndidem Usang Iso Road, Atekong, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9806,
+    "longitude": 8.3381,
+    "phone": "08030967633",
+    "openingHours": "24/7",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-36",
+    "name": "Long Health Pharmacy",
+    "type": "Pharmacy",
+    "address": "42 Marian Road, Ikot Eyo, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9954,
+    "longitude": 8.3452,
+    "phone": "08036050477",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun 10:00 AM - 6:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-37",
+    "name": "Andy Pharmacy",
+    "type": "Pharmacy",
+    "address": "28 Ndidem Usang Iso Road, Marian, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9672,
+    "longitude": 8.3379,
+    "phone": "08064013914",
+    "openingHours": "Mon-Sat 7:30 AM - 9:30 PM, Sun 4:00 PM - 9:30 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-38",
+    "name": "HealthPlus Pharmacy",
+    "type": "Pharmacy",
+    "address": "Calabar Mall, Cultural Center Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9617,
+    "longitude": 8.3258,
+    "phone": "09087198160",
+    "openingHours": "",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-39",
+    "name": "Kamel Pharmacy",
+    "type": "Pharmacy",
+    "address": "90B Goldie Street, Efut Ekondo, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9526,
+    "longitude": 8.3307,
+    "phone": "08037453926",
+    "openingHours": "Mon-Sat 7:00 AM - 7:00 PM, Sun 3:00 PM - 7:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-40",
+    "name": "Rabana Pharmacy and Supermart",
+    "type": "Pharmacy",
+    "address": "39 IBB Way, Akim Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9628,
+    "longitude": 8.3368,
+    "phone": "08036876028",
+    "openingHours": "",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-41",
+    "name": "Rabana Pharmacy - Etta Agbor Roundabout",
+    "type": "Pharmacy",
+    "address": "83 IBB Way, Akim Qua, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.965,
+    "longitude": 8.3531,
+    "phone": "09096786961",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun 10:00 AM - 6:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-42",
+    "name": "Symeed Pharmacy",
+    "type": "Pharmacy",
+    "address": "147 Old Odukpani Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0186,
+    "longitude": 8.3388,
+    "phone": "07054271690",
+    "openingHours": "Mon-Sat 7:30 AM - 9:30 PM, Sun 3:00 PM - 9:30 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-43",
+    "name": "Wellontop Pharmacy",
+    "type": "Pharmacy",
+    "address": "27 Nsefik Eyo Layout, off Marian Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9805,
+    "longitude": 8.3433,
+    "phone": "07064370045",
+    "openingHours": "Mon-Sat 7:30 AM - 10:00 PM, Sun 4:00 PM - 10:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-44",
+    "name": "Bez Pharmacy",
+    "type": "Pharmacy",
+    "address": "26 Etta Agbor Road, Akim Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.959,
+    "longitude": 8.3423,
+    "phone": "08106191743",
+    "openingHours": "Mon-Sat 7:45 AM - 9:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-45",
+    "name": "Sedem Pharmacy - Marian Road",
+    "type": "Pharmacy",
+    "address": "139 Marian Road, Ishie Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9994,
+    "longitude": 8.3451,
+    "phone": "09065516259",
+    "openingHours": "Daily 7:30 AM - 9:30 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-46",
+    "name": "Sedem Pharmacy - Old Marian Road",
+    "type": "Pharmacy",
+    "address": "118 Old Marian Road, Big Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9735,
+    "longitude": 8.3384,
+    "phone": "07036248712",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun 10:00 AM - 6:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-47",
+    "name": "Anijah Pharmacy",
+    "type": "Pharmacy",
+    "address": "23A Etta Agbor Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9569,
+    "longitude": 8.3411,
+    "phone": "08093070030",
+    "openingHours": "",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-48",
+    "name": "Anijah Pharmacy - Dr Edem Street",
+    "type": "Pharmacy",
+    "address": "46 Dr Edem Street, Big Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9761,
+    "longitude": 8.3622,
+    "phone": "08093070030",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun 10:00 AM - 6:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-49",
+    "name": "Akaa Pharmacy - Barracks Road",
+    "type": "Pharmacy",
+    "address": "39/33 Barracks Road, opposite 13 Brigade, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9587,
+    "longitude": 8.3335,
+    "phone": "08132303336",
+    "openingHours": "Daily, hours to be confirmed",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-50",
+    "name": "Akaa Pharmacy - Marian Road",
+    "type": "Pharmacy",
+    "address": "94 Marian Road, Ikot Eyo, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9963,
+    "longitude": 8.3452,
+    "phone": "",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun 10:00 AM - 6:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-51",
+    "name": "G and I Pharmacy - Diamond Hill",
+    "type": "Pharmacy",
+    "address": "Diamond Hill Road, Old Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9789,
+    "longitude": 8.3284,
+    "phone": "08034357055",
+    "openingHours": "Mon-Fri 8:00 AM - 9:30 PM, Sat-Sun 10:30 AM - 7:30 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-52",
+    "name": "G and I Pharmacy - Akim Qua Town",
+    "type": "Pharmacy",
+    "address": "Ikang East Avenue, Akim Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9626,
+    "longitude": 8.3397,
+    "phone": "",
+    "openingHours": "Mon-Sat 9:00 AM - 9:30 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-53",
+    "name": "Palomino Pharmacy",
+    "type": "Pharmacy",
+    "address": "13 Ekpo Archibong Street, Parliamentary Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9958,
+    "longitude": 8.3451,
+    "phone": "08030949350",
+    "openingHours": "Mon-Sat 7:30 AM - 10:00 PM, Sun 3:00 PM - 10:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-54",
+    "name": "Palomino Pharmacy - Branch 2",
+    "type": "Pharmacy",
+    "address": "Parliamentary Road Extension, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0115,
+    "longitude": 8.3473,
+    "phone": "08030949350",
+    "openingHours": "Mon-Sat 7:30 AM - 9:00 PM, Sun 3:00 PM - 9:00 PM",
+    "services": [
+      "Prescription Dispensing",
+      "OTC Medications"
+    ]
+  },
+  {
+    "id": "cr-calabar-55",
+    "name": "Prakal Medical Center",
+    "type": "Diagnostic Center",
+    "address": "83 Eastern Highway, opposite UCTH, Satellite Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9585,
+    "longitude": 8.3474,
+    "phone": "07000077252",
+    "openingHours": "24/7",
+    "services": [
+      "General Consultation",
+      "Laboratory"
+    ]
+  },
+  {
+    "id": "cr-calabar-56",
+    "name": "Mediflex Diagnostics and Medicals",
+    "type": "Diagnostic Center",
+    "address": "78 Etta Agbor Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9498,
+    "longitude": 8.3377,
+    "phone": "07037126429",
+    "openingHours": "Mon 8:30 AM-8:30 PM, Tue 8:00 AM-8:30 PM, Wed-Thu 9:00 AM-9:00 PM, Fri 9:00 AM-12:30 AM, Sat 9:00 AM-9:30 PM, Sun Closed",
+    "services": [
+      "Laboratory",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "cr-calabar-57",
+    "name": "WINAS Medical Laboratories and Diagnostic Centre",
+    "type": "Diagnostic Center",
+    "address": "13 Edim Otop Road, University Satellite, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9656,
+    "longitude": 8.3535,
+    "phone": "09030019481",
+    "openingHours": "Mon-Sat 8:00 AM-7:30 PM, Sun 1:00 PM-3:00 PM",
+    "services": [
+      "Laboratory",
+      "Diagnostics",
+      "DNA Testing"
+    ]
+  },
+  {
+    "id": "cr-calabar-58",
+    "name": "Destinee Medical Diagnostics Laboratories",
+    "type": "Diagnostic Center",
+    "address": "Tonimas Plaza, 184 Etta Agbor Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9571,
+    "longitude": 8.3433,
+    "phone": "08037202556",
+    "openingHours": "Mon-Sat 7:00 AM-7:00 PM, Sun 10:00 AM-6:00 PM",
+    "services": [
+      "Laboratory",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "cr-calabar-59",
+    "name": "Robin Diagnostics Ltd",
+    "type": "Diagnostic Center",
+    "address": "426 Old Odukpani Road, Ikot Ansa, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0203,
+    "longitude": 8.3397,
+    "phone": "07064188825",
+    "openingHours": "Mon-Sat 7:00 AM-9:00 PM, Sun 12:00 PM-9:00 PM",
+    "services": [
+      "Laboratory",
+      "Diagnostics",
+      "Eye Care",
+      "Pharmacy"
+    ]
+  },
+  {
+    "id": "cr-calabar-60",
+    "name": "Standard Specialist Diagnostics and Clinical Services",
+    "type": "Diagnostic Center",
+    "address": "Unical Hall 2 Road, University of Calabar, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9536,
+    "longitude": 8.3436,
+    "phone": "08033239715",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM",
+    "services": [
+      "Laboratory Tests",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "cr-calabar-61",
+    "name": "Zone 3 Medical Laboratories",
+    "type": "Diagnostic Center",
+    "address": "Atimbo Road, University Satellite Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.97,
+    "longitude": 8.3571,
+    "phone": "08065103650",
+    "openingHours": "",
+    "services": [
+      "Laboratory Tests",
+      "Diagnostics"
+    ]
+  },
+  {
+    "id": "cr-calabar-62",
+    "name": "Jionyk Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "31 Victory Way, Satellite Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9616,
+    "longitude": 8.3532,
+    "phone": "08103621320",
+    "openingHours": "Mon-Sat 8:00 AM-8:00 PM, Sun 12:00 PM-6:00 PM",
+    "services": [
+      "Dental Care",
+      "Scaling and Polishing"
+    ]
+  },
+  {
+    "id": "cr-calabar-63",
+    "name": "Vincitore Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "Plot 167 Ibom Close, off Marian Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.966,
+    "longitude": 8.336,
+    "phone": "07053437136",
+    "openingHours": "Mon-Fri 8:30 AM - 5:30 PM, Sat 8:00 AM - 5:30 PM",
+    "services": [
+      "Dental Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-64",
+    "name": "Gold Sparkle Dental Clinic",
+    "type": "Dental Clinic",
+    "address": "84 Goldie Street, Efut Ekondo, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9537,
+    "longitude": 8.3295,
+    "phone": "08063887856",
+    "openingHours": "Mon-Fri 8:00 AM - 6:00 PM, Sat 10:00 AM - 4:00 PM",
+    "services": [
+      "Dental Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-65",
+    "name": "Joegan Dental Centre",
+    "type": "Dental Clinic",
+    "address": "10 IBB Way, Big Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9654,
+    "longitude": 8.3297,
+    "phone": "08136288375",
+    "openingHours": "Mon-Fri 8:00 AM - 5:30 PM",
+    "services": [
+      "Dental Consultation"
+    ]
+  },
+  {
+    "id": "cr-calabar-66",
+    "name": "St. Cecilia Eye Clinic and Vision Center",
+    "type": "Optical Center",
+    "address": "Venetian Mall, Plot 5 Murtala Mohammed Highway, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0243,
+    "longitude": 8.3321,
+    "phone": "08163994178",
+    "openingHours": "Mon-Fri 8:00 AM-6:00 PM, Sat 9:00 AM-2:00 PM, Sun Closed",
+    "services": [
+      "Eye Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-67",
+    "name": "New World Eye Clinic",
+    "type": "Optical Center",
+    "address": "22 Mayne Avenue, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9487,
+    "longitude": 8.331,
+    "phone": "09064435284",
+    "openingHours": "Mon-Fri 8:00 AM-5:00 PM, Sat-Sun 10:00 AM-6:00 PM",
+    "services": [
+      "Eye Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-68",
+    "name": "Mego Vision Clinic",
+    "type": "Optical Center",
+    "address": "54 Ndidem Usang Iso Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9712,
+    "longitude": 8.3392,
+    "phone": "08138202177",
+    "openingHours": "Mon-Fri 8:00 AM-6:00 PM, Sat 9:00 AM-2:00 PM, Sun Closed",
+    "services": [
+      "Eye Care",
+      "Eyeglasses"
+    ]
+  },
+  {
+    "id": "cr-calabar-69",
+    "name": "Elim Eye Hospital",
+    "type": "Optical Center",
+    "address": "41 Diamond Hill Road, Old Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9816,
+    "longitude": 8.3285,
+    "phone": "08101073021",
+    "openingHours": "Mon-Sat 8:00 AM - 5:00 PM",
+    "services": [
+      "Eye Exam",
+      "Eye Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-70",
+    "name": "Zerah Eye Hospital and Laser Centre",
+    "type": "Optical Center",
+    "address": "Big Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9681,
+    "longitude": 8.3367,
+    "phone": "08164021613",
+    "openingHours": "Mon-Fri 9:00 AM - 5:00 PM, Sat 10:00 AM - 2:00 PM",
+    "services": [
+      "Eye Exam",
+      "Eye Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-71",
+    "name": "Apex Eye Clinic",
+    "type": "Optical Center",
+    "address": "8 Bassey Duke Street, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9552,
+    "longitude": 8.3236,
+    "phone": "08036694538",
+    "openingHours": "",
+    "services": [
+      "Eye Exam",
+      "Eye Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-72",
+    "name": "Graceview Eye Clinic and Optical Center",
+    "type": "Optical Center",
+    "address": "79 Etta Agbor Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9495,
+    "longitude": 8.3377,
+    "phone": "08035079789",
+    "openingHours": "Mon-Fri 8:00 AM - 6:00 PM, Sat 8:00 AM - 2:00 PM",
+    "services": [
+      "Eye Exam",
+      "Eye Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-73",
+    "name": "Victors Fitness",
+    "type": "Gym",
+    "address": "1 Parkland, State Housing, Atekong, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9861,
+    "longitude": 8.3414,
+    "phone": "08161882880",
+    "openingHours": "Mon-Sat 6:00 AM - 9:30 PM, Sun 4:00 PM - 7:00 PM",
+    "services": [
+      "Gym Training"
+    ]
+  },
+  {
+    "id": "cr-calabar-74",
+    "name": "Lux Fitness Gym",
+    "type": "Gym",
+    "address": "University of Calabar, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9545,
+    "longitude": 8.3435,
+    "phone": "07069385126",
+    "openingHours": "Mon-Sat 6:30 AM - 8:30 PM",
+    "services": [
+      "Gym Training"
+    ]
+  },
+  {
+    "id": "cr-calabar-75",
+    "name": "Profitness Center",
+    "type": "Gym",
+    "address": "1 Big Qua Road, Big Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9678,
+    "longitude": 8.328,
+    "phone": "07039024384",
+    "openingHours": "Mon-Fri 7:00 AM - 9:00 AM, Sat 7:00 AM - 10:00 AM",
+    "services": [
+      "Gym Training"
+    ]
+  },
+  {
+    "id": "cr-calabar-76",
+    "name": "The Team DBB Fitness",
+    "type": "Gym",
+    "address": "Plot 1A Nsefik Eyo Layout, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.981,
+    "longitude": 8.3438,
+    "phone": "08137716270",
+    "openingHours": "Mon-Sat 6:00 AM - 8:00 PM",
+    "services": [
+      "Gym Training"
+    ]
+  },
+  {
+    "id": "cr-calabar-77",
+    "name": "Xpose Fitness Gym",
+    "type": "Gym",
+    "address": "95 IBB Road, Akim Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9622,
+    "longitude": 8.347,
+    "phone": "",
+    "openingHours": "Mon-Sat 6:30 AM - 9:30 PM",
+    "services": [
+      "Gym Training"
+    ]
+  },
+  {
+    "id": "cr-calabar-78",
+    "name": "Njama Fitness Gym, Massage and Physiotherapy",
+    "type": "Gym",
+    "address": "88 Atekong Drive, State Housing Estate, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9812,
+    "longitude": 8.3418,
+    "phone": "08035281253",
+    "openingHours": "Mon-Sat 6:00 AM - 9:00 PM, Sun 1:00 PM - 9:00 PM",
+    "services": [
+      "Gym Training"
+    ]
+  },
+  {
+    "id": "cr-calabar-79",
+    "name": "Dot On Massage Therapy and Spa",
+    "type": "Spa",
+    "address": "80 Etta Agbor Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9493,
+    "longitude": 8.3372,
+    "phone": "07068626727",
+    "openingHours": "24/7",
+    "services": [
+      "Massage",
+      "Spa Treatments"
+    ]
+  },
+  {
+    "id": "cr-calabar-80",
+    "name": "Hogis Luxury Spa and Wellness",
+    "type": "Spa",
+    "address": "7 Akim Close, Housing Estate Road, Atekong, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9839,
+    "longitude": 8.3414,
+    "phone": "07067692450",
+    "openingHours": "Mon-Sat 24 hours",
+    "services": [
+      "Massage",
+      "Spa Treatments"
+    ]
+  },
+  {
+    "id": "cr-calabar-81",
+    "name": "Mabass Spa Clinic",
+    "type": "Spa",
+    "address": "Freeman's Hotel, 128 Ndidem Usang Iso Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9872,
+    "longitude": 8.3434,
+    "phone": "09035890991",
+    "openingHours": "24/7",
+    "services": [
+      "Massage",
+      "Spa Treatments"
+    ]
+  },
+  {
+    "id": "cr-calabar-82",
+    "name": "Auxpower Massage Spa",
+    "type": "Spa",
+    "address": "2 Calabar-Ikang Road, opposite Big Qua Road, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9657,
+    "longitude": 8.3294,
+    "phone": "08063922987",
+    "openingHours": "Mon-Sat 8:00 AM - 6:00 PM, Sun 4:00 PM - 7:00 PM",
+    "services": [
+      "Massage",
+      "Spa Treatments"
+    ]
+  },
+  {
+    "id": "cr-calabar-83",
+    "name": "Mary Mother of Mercy IVF Fertility Clinic",
+    "type": "Specialist Center",
+    "address": "13B NPA Quarters Road, Ekorinim, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9999,
+    "longitude": 8.3265,
+    "phone": "08033424267",
+    "openingHours": "24/7",
+    "services": [
+      "IVF",
+      "Fertility Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-84",
+    "name": "St. Joseph Specialist Clinic and Cancer Treatment Center",
+    "type": "Specialist Center",
+    "address": "41 Adiahbo Street, State Housing Estate, Atekong, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9831,
+    "longitude": 8.3413,
+    "phone": "08027640899",
+    "openingHours": "24/7",
+    "services": [
+      "Specialist Consultation",
+      "Cancer Care"
+    ]
+  },
+  {
+    "id": "cr-calabar-85",
+    "name": "Mindful Haven Clinic and Rehab Center",
+    "type": "Specialist Center",
+    "address": "1 Barrister Asuquo Cowan Close, Federal Housing Estate, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 5.0238,
+    "longitude": 8.3351,
+    "phone": "08068822643",
+    "openingHours": "Daily 8:30 AM - 8:00 PM",
+    "services": [
+      "Mental Health Care",
+      "Rehabilitation"
+    ]
+  },
+  {
+    "id": "cr-calabar-86",
+    "name": "Bethesda Physiotherapy and Wellness Clinic",
+    "type": "Physiotherapy Clinic",
+    "address": "61 Old Ikang Road, Big Qua Town, Calabar, Cross River",
+    "state": "Cross River",
+    "latitude": 4.9707,
+    "longitude": 8.3376,
+    "phone": "08144647736",
+    "openingHours": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun 10:00 AM - 6:00 PM",
+    "services": [
+      "Physiotherapy"
+    ]
+  }
+]
